@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T02:30:40+09:00",
+ "fetched_at": "2026-12-02T02:30:41+09:00",
  "source": "https://k-tai-iosys.com/pricelist/smartphone/<brand>/",
  "note": "本番(Streamlit Cloud)からは買取サイトが403で取得できないため、住宅IP環境で取得したこのスナップショットをフォールバックに使う。",
  "brands": [
@@ -7199,33 +7199,33 @@
   },
   {
    "name": "docomo版SIMフリー Xperia10 VIII SO-52G",
-   "unused_price": 65000,
-   "used_max": 61000,
-   "used_min": 42000,
+   "unused_price": 77000,
+   "used_max": 73000,
+   "used_min": 51000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "au版SIMフリー Xperia10 VIII SOG18",
-   "unused_price": 65000,
-   "used_max": 61000,
-   "used_min": 42000,
+   "unused_price": 77000,
+   "used_max": 73000,
+   "used_min": 51000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SoftBank版SIMフリー Xperia10 VIII A602SO",
-   "unused_price": 52000,
-   "used_max": 48800,
-   "used_min": 33600,
+   "unused_price": 61600,
+   "used_max": 58400,
+   "used_min": 40800,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia10 VIII 国内版",
-   "unused_price": 71000,
-   "used_max": 61000,
-   "used_min": 45000,
+   "unused_price": 79000,
+   "used_max": 73000,
+   "used_min": 54000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
@@ -7327,57 +7327,57 @@
   },
   {
    "name": "docomo版SIMフリー Xperia1 VII SO-51F docomo版 12GB/256GB",
-   "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "unused_price": 96000,
+   "used_max": 91000,
+   "used_min": 68000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "au版SIMフリー Xperia1 VII SOG15 au版 12GB/256GB",
-   "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "unused_price": 96000,
+   "used_max": 91000,
+   "used_min": 68000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SoftBank版SIMフリー Xperia1 VII A501SO SoftBank版 12GB/256GB",
-   "unused_price": 84000,
-   "used_max": 76800,
-   "used_min": 57600,
+   "unused_price": 76800,
+   "used_max": 72800,
+   "used_min": 54400,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 VII XQ-FS44 国内版 12GB/256GB",
-   "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "unused_price": 96000,
+   "used_max": 91000,
+   "used_min": 68000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 VII XQ-FS44 国内版 12GB/512GB",
-   "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "unused_price": 103000,
+   "used_max": 98000,
+   "used_min": 73000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 VII XQ-FS44 国内版 16GB/512GB",
-   "unused_price": 136000,
-   "used_max": 121000,
-   "used_min": 90000,
+   "unused_price": 110000,
+   "used_max": 105000,
+   "used_min": 78000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 VII XQ-FS44-1/SW スターウォーズ限定 国内版 12GB/256GB",
-   "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "unused_price": 96000,
+   "used_max": 91000,
+   "used_min": 68000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
@@ -7463,33 +7463,33 @@
   },
   {
    "name": "docomo版SIMフリー Xperia1 VI SO-51E docomo版",
-   "unused_price": 84000,
-   "used_max": 79000,
-   "used_min": 55000,
+   "unused_price": 81000,
+   "used_max": 66000,
+   "used_min": 46000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "au版SIMフリー Xperia1 VI SOG13 au版",
-   "unused_price": 84000,
-   "used_max": 79000,
-   "used_min": 55000,
+   "unused_price": 81000,
+   "used_max": 66000,
+   "used_min": 46000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SoftBank版SIMフリー Xperia1 VI A401SO SoftBank版",
-   "unused_price": 67200,
-   "used_max": 63200,
-   "used_min": 44000,
+   "unused_price": 64800,
+   "used_max": 52800,
+   "used_min": 36800,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 VI 国内版",
-   "unused_price": 84000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "unused_price": 81000,
+   "used_max": 66000,
+   "used_min": 49000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
@@ -7743,49 +7743,49 @@
   },
   {
    "name": "docomo版SIMフリー Xperia1 IV SO-51C docomo版",
-   "unused_price": 35000,
-   "used_max": 30000,
-   "used_min": 21000,
+   "unused_price": 38000,
+   "used_max": 35000,
+   "used_min": 24000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "au版SIMフリー Xperia1 IV SOG06 au版",
-   "unused_price": 35000,
-   "used_max": 30000,
-   "used_min": 21000,
+   "unused_price": 38000,
+   "used_max": 35000,
+   "used_min": 24000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SoftBank版SIMフリー Xperia1 IV A201SO SoftBank版",
-   "unused_price": 28000,
-   "used_max": 24000,
-   "used_min": 16800,
+   "unused_price": 30400,
+   "used_max": 28000,
+   "used_min": 19200,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 IV 国内版",
-   "unused_price": 35000,
-   "used_max": 30000,
-   "used_min": 22000,
+   "unused_price": 38000,
+   "used_max": 35000,
+   "used_min": 26000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SIMフリー Xperia1 IV 海外版",
-   "unused_price": 20000,
-   "used_max": 18000,
-   "used_min": 12000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 IV Gaming Edition 国内版",
-   "unused_price": 40000,
-   "used_max": 35000,
-   "used_min": 26000,
+   "unused_price": 41000,
+   "used_max": 38000,
+   "used_min": 28000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
@@ -7895,57 +7895,57 @@
   },
   {
    "name": "docomo Xperia1 III SO-51B docomo版",
-   "unused_price": 23000,
-   "used_max": 20000,
-   "used_min": 14000,
+   "unused_price": 25000,
+   "used_max": 23000,
+   "used_min": 16000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "au Xperia1 III SOG03 au版",
-   "unused_price": 23000,
-   "used_max": 20000,
-   "used_min": 14000,
+   "unused_price": 25000,
+   "used_max": 23000,
+   "used_min": 16000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "Softbank Xperia1 III A101SO Softbank版",
-   "unused_price": 18400,
-   "used_max": 16000,
-   "used_min": 11200,
+   "unused_price": 20000,
+   "used_max": 18400,
+   "used_min": 12800,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SIMロック解除済 Xperia1 III SO-51B SIMロック解除済",
-   "unused_price": 23000,
-   "used_max": 20000,
-   "used_min": 14000,
+   "unused_price": 25000,
+   "used_max": 23000,
+   "used_min": 16000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SIMロック解除済 Xperia1 III SOG03 SIMロック解除済",
-   "unused_price": 23000,
-   "used_max": 20000,
-   "used_min": 14000,
+   "unused_price": 25000,
+   "used_max": 23000,
+   "used_min": 16000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "SIMロック解除済 Xperia1 III A101SO SIMロック解除済",
-   "unused_price": 18400,
-   "used_max": 16000,
-   "used_min": 11200,
+   "unused_price": 20000,
+   "used_max": 18400,
+   "used_min": 12800,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
   {
    "name": "国内版SIMフリー Xperia1 III 国内版",
-   "unused_price": 23000,
-   "used_max": 20000,
-   "used_min": 15000,
+   "unused_price": 25000,
+   "used_max": 23000,
+   "used_min": 17000,
    "brand": "xperia",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xperia/"
   },
@@ -9047,33 +9047,33 @@
   },
   {
    "name": "docomo版SIMフリー Galaxy S26 Ultra SC-53G docomo版SIMフリー 256GB",
-   "unused_price": 157000,
-   "used_max": 148000,
-   "used_min": 103000,
+   "unused_price": 150000,
+   "used_max": 140000,
+   "used_min": 98000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au版SIMフリー Galaxy S26 Ultra SCG37 au版SIMフリー 256GB",
-   "unused_price": 157000,
-   "used_max": 148000,
-   "used_min": 103000,
+   "unused_price": 150000,
+   "used_max": 140000,
+   "used_min": 98000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SoftBank版SIMフリー Galaxy S26 Ultra SM-S948Z SoftBank版SIMフリー 256GB",
-   "unused_price": 125600,
-   "used_max": 118400,
-   "used_min": 82400,
+   "unused_price": 120000,
+   "used_max": 112000,
+   "used_min": 78400,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SIMフリー Galaxy S26 Ultra 国内版 256GB",
-   "unused_price": 157000,
-   "used_max": 148000,
-   "used_min": 103000,
+   "unused_price": 150000,
+   "used_max": 140000,
+   "used_min": 98000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -9087,65 +9087,65 @@
   },
   {
    "name": "docomo版SIMフリー Galaxy S26 Ultra SC-53G docomo版SIMフリー 512GB",
-   "unused_price": 186000,
-   "used_max": 163000,
-   "used_min": 114000,
+   "unused_price": 180000,
+   "used_max": 160000,
+   "used_min": 112000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au版SIMフリー Galaxy S26 Ultra SCG37 au版SIMフリー 512GB",
-   "unused_price": 186000,
-   "used_max": 163000,
-   "used_min": 114000,
+   "unused_price": 180000,
+   "used_max": 160000,
+   "used_min": 112000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SoftBank版SIMフリー Galaxy S26 Ultra SM-S948Z SoftBank版SIMフリー 512GB",
-   "unused_price": 148800,
-   "used_max": 130400,
-   "used_min": 91200,
+   "unused_price": 144000,
+   "used_max": 128000,
+   "used_min": 89600,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SIMフリー Galaxy S26 Ultra 国内版 512GB",
-   "unused_price": 186000,
-   "used_max": 163000,
-   "used_min": 114000,
+   "unused_price": 180000,
+   "used_max": 160000,
+   "used_min": 112000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "docomo版SIMフリー Galaxy S26 Ultra SC-53G docomo版SIMフリー 1TB",
-   "unused_price": 201000,
-   "used_max": 173000,
-   "used_min": 121000,
+   "unused_price": 205000,
+   "used_max": 175000,
+   "used_min": 122000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au版SIMフリー Galaxy S26 Ultra SCG37 au版SIMフリー 1TB",
-   "unused_price": 201000,
-   "used_max": 173000,
-   "used_min": 121000,
+   "unused_price": 205000,
+   "used_max": 175000,
+   "used_min": 122000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SoftBank版SIMフリー Galaxy S26 Ultra SM-S948Z SoftBank版SIMフリー 1TB",
-   "unused_price": 160800,
-   "used_max": 138400,
-   "used_min": 96800,
+   "unused_price": 144000,
+   "used_max": 128000,
+   "used_min": 89600,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SIMフリー Galaxy S26 Ultra 国内版 1TB",
-   "unused_price": 201000,
-   "used_max": 173000,
-   "used_min": 121000,
+   "unused_price": 205000,
+   "used_max": 175000,
+   "used_min": 122000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -9287,17 +9287,17 @@
   },
   {
    "name": "docomo版SIMフリー Galaxy A36 5G SC-54F docomo版",
-   "unused_price": 31000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "unused_price": 41000,
+   "used_max": 38000,
+   "used_min": 26000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "国内版SIMフリー Galaxy A36 5G 国内版",
-   "unused_price": 31000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "unused_price": 41000,
+   "used_max": 38000,
+   "used_min": 26000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -10335,17 +10335,17 @@
   },
   {
    "name": "docomo版SIMフリー Galaxy S22 SC-51C docomo版",
-   "unused_price": 32000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "unused_price": 34000,
+   "used_max": 31000,
+   "used_min": 21000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au版SIMフリー Galaxy S22 SCG13 au版",
-   "unused_price": 32000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "unused_price": 34000,
+   "used_max": 31000,
+   "used_min": 21000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -10799,17 +10799,17 @@
   },
   {
    "name": "docomo Galaxy Note20 Ultra 5G SC-53A docomo版",
-   "unused_price": 32000,
-   "used_max": 29000,
-   "used_min": 20000,
+   "unused_price": 36000,
+   "used_max": 33000,
+   "used_min": 23000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au Galaxy Note20 Ultra 5G SCG06 au版",
-   "unused_price": 32000,
-   "used_max": 29000,
-   "used_min": 20000,
+   "unused_price": 36000,
+   "used_max": 33000,
+   "used_min": 23000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -10855,17 +10855,17 @@
   },
   {
    "name": "SIMロック解除済 Galaxy Note20 Ultra 5G SC-53A SIMロック解除済",
-   "unused_price": 32000,
-   "used_max": 29000,
-   "used_min": 20000,
+   "unused_price": 36000,
+   "used_max": 33000,
+   "used_min": 23000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SIMロック解除済 Galaxy Note20 Ultra 5G SCG06 SIMロック解除済",
-   "unused_price": 32000,
-   "used_max": 29000,
-   "used_min": 20000,
+   "unused_price": 36000,
+   "used_max": 33000,
+   "used_min": 23000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
@@ -12399,63 +12399,63 @@
   },
   {
    "name": "au版SIMフリー Pixel9 Pro XL 128GB au版",
-   "unused_price": 91000,
+   "unused_price": 79000,
+   "used_max": 74000,
+   "used_min": 51000,
+   "brand": "pixel",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
+  },
+  {
+   "name": "SoftBank版SIMフリー Pixel9 Pro XL 128GB SoftBank版",
+   "unused_price": 63200,
+   "used_max": 59200,
+   "used_min": 40800,
+   "brand": "pixel",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
+  },
+  {
+   "name": "国内版SIMフリー Pixel9 Pro XL 128GB 国内版",
+   "unused_price": 79000,
+   "used_max": 74000,
+   "used_min": 59000,
+   "brand": "pixel",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
+  },
+  {
+   "name": "docomo版SIMフリー Pixel9 Pro XL 256GB docomo版",
+   "unused_price": 86000,
    "used_max": 81000,
    "used_min": 56000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
-   "name": "SoftBank版SIMフリー Pixel9 Pro XL 128GB SoftBank版",
-   "unused_price": 72800,
+   "name": "au版SIMフリー Pixel9 Pro XL 256GB au版",
+   "unused_price": 86000,
+   "used_max": 81000,
+   "used_min": 56000,
+   "brand": "pixel",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
+  },
+  {
+   "name": "SoftBank版SIMフリー Pixel9 Pro XL 256GB SoftBank版",
+   "unused_price": 68800,
    "used_max": 64800,
    "used_min": 44800,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
-   "name": "国内版SIMフリー Pixel9 Pro XL 128GB 国内版",
-   "unused_price": 91000,
+   "name": "国内版SIMフリー Pixel9 Pro XL 256GB 国内版",
+   "unused_price": 86000,
    "used_max": 81000,
    "used_min": 64000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
-   "name": "docomo版SIMフリー Pixel9 Pro XL 256GB docomo版",
-   "unused_price": 96000,
-   "used_max": 86000,
-   "used_min": 60000,
-   "brand": "pixel",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
-  },
-  {
-   "name": "au版SIMフリー Pixel9 Pro XL 256GB au版",
-   "unused_price": 96000,
-   "used_max": 86000,
-   "used_min": 60000,
-   "brand": "pixel",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
-  },
-  {
-   "name": "SoftBank版SIMフリー Pixel9 Pro XL 256GB SoftBank版",
-   "unused_price": 76800,
-   "used_max": 68800,
-   "used_min": 48000,
-   "brand": "pixel",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
-  },
-  {
-   "name": "国内版SIMフリー Pixel9 Pro XL 256GB 国内版",
-   "unused_price": 96000,
-   "used_max": 86000,
-   "used_min": 68000,
-   "brand": "pixel",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
-  },
-  {
    "name": "au版SIMフリー Pixel9 Pro XL 512GB au版",
-   "unused_price": 106000,
+   "unused_price": 96000,
    "used_max": 91000,
    "used_min": 63000,
    "brand": "pixel",
@@ -12463,7 +12463,7 @@
   },
   {
    "name": "SoftBank版SIMフリー Pixel9 Pro XL 512GB SoftBank版",
-   "unused_price": 84800,
+   "unused_price": 76800,
    "used_max": 72800,
    "used_min": 50400,
    "brand": "pixel",
@@ -12471,7 +12471,7 @@
   },
   {
    "name": "国内版SIMフリー Pixel9 Pro XL 512GB 国内版",
-   "unused_price": 106000,
+   "unused_price": 96000,
    "used_max": 91000,
    "used_min": 72000,
    "brand": "pixel",
@@ -12904,48 +12904,48 @@
   {
    "name": "au版SIMフリー Pixel7 128GB au版",
    "unused_price": 30000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
    "name": "SoftBank版SIMフリー Pixel7 128GB SoftBank版",
    "unused_price": 24000,
-   "used_max": 22400,
-   "used_min": 15200,
+   "used_max": 20800,
+   "used_min": 14400,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
    "name": "国内版SIMフリー Pixel7 128GB 国内版",
    "unused_price": 30000,
-   "used_max": 28000,
-   "used_min": 19000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
    "name": "au版SIMフリー Pixel7 Pro 128GB au版",
-   "unused_price": 37000,
-   "used_max": 33000,
-   "used_min": 23000,
+   "unused_price": 33000,
+   "used_max": 29000,
+   "used_min": 20000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
    "name": "SoftBank版SIMフリー Pixel7 Pro 128GB SoftBank版",
-   "unused_price": 29600,
-   "used_max": 26400,
-   "used_min": 18400,
+   "unused_price": 26400,
+   "used_max": 23200,
+   "used_min": 16000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
   {
    "name": "国内版SIMフリー Pixel7 Pro 128GB 国内版",
-   "unused_price": 37000,
-   "used_max": 33000,
-   "used_min": 23000,
+   "unused_price": 33000,
+   "used_max": 29000,
+   "used_min": 20000,
    "brand": "pixel",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/pixel/"
   },
@@ -13375,25 +13375,25 @@
   },
   {
    "name": "docomo版SIMフリー arrows We3 F-52G docomo版SIMフリー",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 20000,
+   "used_max": 18000,
+   "used_min": 12000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
   {
    "name": "au版SIMフリー arrows We3 FCG04 au版SIMフリー",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 20000,
+   "used_max": 18000,
+   "used_min": 12000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
   {
    "name": "国内版 SIMフリー arrows We3 M09 国内版 64GB",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 20000,
+   "used_max": 18000,
+   "used_min": 12000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
@@ -13407,33 +13407,33 @@
   },
   {
    "name": "楽天版 arrows We3 M09 楽天版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 20000,
+   "used_max": 18000,
+   "used_min": 12000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
   {
    "name": "UQmobile版 arrows We3 FCG04 UQmobile版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 20000,
+   "used_max": 18000,
+   "used_min": 12000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
   {
    "name": "docomo版SIMフリー arrows Alpha F-51F docomo版",
-   "unused_price": 49000,
-   "used_max": 43000,
-   "used_min": 30000,
+   "unused_price": 58000,
+   "used_max": 51000,
+   "used_min": 35000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
   {
    "name": "国内版SIMフリー arrows Alpha M08 国内版",
-   "unused_price": 49000,
-   "used_max": 43000,
-   "used_min": 30000,
+   "unused_price": 58000,
+   "used_max": 51000,
+   "used_min": 35000,
    "brand": "arrows",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/arrows/"
   },
@@ -14791,25 +14791,25 @@
   },
   {
    "name": "国内版SIMフリー moto g37j 国内版 128GB",
-   "unused_price": 17000,
-   "used_max": 13000,
-   "used_min": 9000,
+   "unused_price": 18000,
+   "used_max": 16000,
+   "used_min": 11000,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
   {
    "name": "楽天版 moto g37j 楽天版 64GB",
-   "unused_price": 15000,
-   "used_max": 11000,
-   "used_min": 7000,
+   "unused_price": 16000,
+   "used_max": 14000,
+   "used_min": 9000,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
   {
    "name": "SoftBank版SIMフリー moto g37 A601MO SoftBank版",
-   "unused_price": 10400,
-   "used_max": 8800,
-   "used_min": 5600,
+   "unused_price": 12800,
+   "used_max": 11200,
+   "used_min": 7200,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
@@ -14831,9 +14831,9 @@
   },
   {
    "name": "国内版SIMフリー moto g06 国内版",
-   "unused_price": 12000,
-   "used_max": 10000,
-   "used_min": 7000,
+   "unused_price": 14000,
+   "used_max": 12000,
+   "used_min": 8000,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
@@ -14879,17 +14879,17 @@
   },
   {
    "name": "国内版SIMフリー moto g66j 5G 国内版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 24000,
+   "used_max": 22000,
+   "used_min": 15000,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
   {
    "name": "Ymobile版SIMフリー moto g66y 5G A501MO Ymobile版",
-   "unused_price": 12000,
-   "used_max": 10400,
-   "used_min": 7200,
+   "unused_price": 15200,
+   "used_max": 13600,
+   "used_min": 8800,
    "brand": "motorola",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/motorola/"
   },
@@ -15391,33 +15391,33 @@
   },
   {
    "name": "docomo版SIMフリー AQUOS wish5 SH-52F",
-   "unused_price": 25000,
-   "used_max": 23000,
-   "used_min": 16000,
+   "unused_price": 29000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "国内版SIMフリー AQUOS wish5 SH-M32",
-   "unused_price": 25000,
-   "used_max": 23000,
-   "used_min": 16000,
+   "unused_price": 29000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "楽天版SIMフリー AQUOS wish5 SH-M32",
-   "unused_price": 25000,
-   "used_max": 23000,
-   "used_min": 16000,
+   "unused_price": 29000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "Ymobile版SIMフリー AQUOS wish5 A502SH",
-   "unused_price": 20000,
-   "used_max": 18400,
-   "used_min": 12800,
+   "unused_price": 23200,
+   "used_max": 20800,
+   "used_min": 14400,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
@@ -15711,25 +15711,25 @@
   },
   {
    "name": "docomo版SIMフリー AQUOS R8 Pro docomo版",
-   "unused_price": 42000,
-   "used_max": 35000,
-   "used_min": 24000,
+   "unused_price": 41000,
+   "used_max": 39000,
+   "used_min": 27000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "SoftBank版SIMフリー AQUOS R8 Pro SoftBank版",
-   "unused_price": 33600,
-   "used_max": 28000,
-   "used_min": 19200,
+   "unused_price": 32800,
+   "used_max": 31200,
+   "used_min": 21600,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "国内版SIMフリー AQUOS R8 Pro 国内版",
-   "unused_price": 42000,
-   "used_max": 35000,
-   "used_min": 24000,
+   "unused_price": 41000,
+   "used_max": 39000,
+   "used_min": 27000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
@@ -15783,17 +15783,17 @@
   },
   {
    "name": "docomo版SIMフリー AQUOS R7 SH-52C docomo版",
-   "unused_price": 27000,
-   "used_max": 25000,
-   "used_min": 17000,
+   "unused_price": 25000,
+   "used_max": 21000,
+   "used_min": 14000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "SoftBank版SIMフリー AQUOS R7 A202SH SoftBank版",
-   "unused_price": 21600,
-   "used_max": 20000,
-   "used_min": 13600,
+   "unused_price": 20000,
+   "used_max": 16800,
+   "used_min": 11200,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
@@ -15911,22 +15911,46 @@
   },
   {
    "name": "docomo AQUOS R6 SH-51B docomo版",
-   "unused_price": 15000,
-   "used_max": 13000,
-   "used_min": 9000,
+   "unused_price": 19000,
+   "used_max": 17000,
+   "used_min": 11000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "Softbank AQUOS R6 A101SH Softbank版",
-   "unused_price": 12000,
-   "used_max": 10400,
-   "used_min": 7200,
+   "unused_price": 15200,
+   "used_max": 13600,
+   "used_min": 8800,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "SIMロック解除済 AQUOS R6 SH-51B SIMロック解除済",
+   "unused_price": 19000,
+   "used_max": 17000,
+   "used_min": 11000,
+   "brand": "aquos",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
+  },
+  {
+   "name": "SIMロック解除済 AQUOS R6 A101SH SIMロック解除済",
+   "unused_price": 15200,
+   "used_max": 13600,
+   "used_min": 8800,
+   "brand": "aquos",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
+  },
+  {
+   "name": "国内版SIMフリー AQUOS R6 SH-M22 国内版",
+   "unused_price": 19000,
+   "used_max": 17000,
+   "used_min": 11000,
+   "brand": "aquos",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
+  },
+  {
+   "name": "docomo AQUOS R5G SH-51A docomo版",
    "unused_price": 15000,
    "used_max": 13000,
    "used_min": 9000,
@@ -15934,7 +15958,15 @@
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
-   "name": "SIMロック解除済 AQUOS R6 A101SH SIMロック解除済",
+   "name": "au AQUOS R5G SHG01 au版",
+   "unused_price": 15000,
+   "used_max": 13000,
+   "used_min": 9000,
+   "brand": "aquos",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
+  },
+  {
+   "name": "Softbank AQUOS R5G 908SH Softbank版",
    "unused_price": 12000,
    "used_max": 10400,
    "used_min": 7200,
@@ -15942,7 +15974,7 @@
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
-   "name": "国内版SIMフリー AQUOS R6 SH-M22 国内版",
+   "name": "SIMロック解除済 AQUOS R5G SH-51A SIMロック解除済",
    "unused_price": 15000,
    "used_max": 13000,
    "used_min": 9000,
@@ -15950,58 +15982,26 @@
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
-   "name": "docomo AQUOS R5G SH-51A docomo版",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
-   "brand": "aquos",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
-  },
-  {
-   "name": "au AQUOS R5G SHG01 au版",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
-   "brand": "aquos",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
-  },
-  {
-   "name": "Softbank AQUOS R5G 908SH Softbank版",
-   "unused_price": 8800,
-   "used_max": 7200,
-   "used_min": 4800,
-   "brand": "aquos",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
-  },
-  {
-   "name": "SIMロック解除済 AQUOS R5G SH-51A SIMロック解除済",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
-   "brand": "aquos",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
-  },
-  {
    "name": "SIMロック解除済 AQUOS R5G SHG01 SIMロック解除済",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
+   "unused_price": 15000,
+   "used_max": 13000,
+   "used_min": 9000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "SIMロック解除済 AQUOS R5G 908SH SIMロック解除済",
-   "unused_price": 8800,
-   "used_max": 7200,
-   "used_min": 4800,
+   "unused_price": 12000,
+   "used_max": 10400,
+   "used_min": 7200,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
   {
    "name": "楽天版SIMフリー AQUOS R5G SH-RM14 楽天版",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
+   "unused_price": 15000,
+   "used_max": 13000,
+   "used_min": 9000,
    "brand": "aquos",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/aquos/"
   },
@@ -17383,9 +17383,9 @@
   },
   {
    "name": "国内版SIMフリー REDMI17 5G 国内版 256GB",
-   "unused_price": 27000,
-   "used_max": 25000,
-   "used_min": 17000,
+   "unused_price": 23000,
+   "used_max": 21000,
+   "used_min": 14000,
    "brand": "xiaomi",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/xiaomi/"
   },
@@ -18935,9 +18935,9 @@
   },
   {
    "name": "国内版 OPPO Reno16 5G 国内版",
-   "unused_price": 60000,
-   "used_max": 55000,
-   "used_min": 38000,
+   "unused_price": 56000,
+   "used_max": 53000,
+   "used_min": 37000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
@@ -18951,41 +18951,41 @@
   },
   {
    "name": "国内版 SIMフリー OPPO Reno15 A 国内版 12GB/256GB",
-   "unused_price": 44000,
-   "used_max": 39000,
-   "used_min": 27000,
+   "unused_price": 45000,
+   "used_max": 41000,
+   "used_min": 28000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
   {
    "name": "国内版 SIMフリー OPPO Reno15 A 国内版 8GB/128GB",
-   "unused_price": 38000,
-   "used_max": 35000,
-   "used_min": 24000,
+   "unused_price": 40000,
+   "used_max": 37000,
+   "used_min": 25000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
   {
    "name": "楽天版 OPPO Reno15 A 楽天版 8GB/128GB",
-   "unused_price": 38000,
-   "used_max": 35000,
-   "used_min": 24000,
+   "unused_price": 40000,
+   "used_max": 37000,
+   "used_min": 25000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
   {
    "name": "UQmobile版 OPPO Reno15 A OPG08 UQmobile版",
-   "unused_price": 38000,
-   "used_max": 34000,
-   "used_min": 23000,
+   "unused_price": 40000,
+   "used_max": 37000,
+   "used_min": 25000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
   {
    "name": "Ymobile版 OPPO Reno15 A A601OP Ymobile版",
-   "unused_price": 28000,
-   "used_max": 25600,
-   "used_min": 17600,
+   "unused_price": 32000,
+   "used_max": 29600,
+   "used_min": 20000,
    "brand": "oppo",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/oppo/"
   },
@@ -19999,9 +19999,9 @@
   },
   {
    "name": "SIMフリー moto g66j 5G 国内版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 24000,
+   "used_max": 22000,
+   "used_min": 15000,
    "brand": "simfree",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/simfree/"
   },
@@ -21159,9 +21159,9 @@
   },
   {
    "name": "SIMフリー AQUOS R8 Pro SH-R80p 楽天版",
-   "unused_price": 42000,
-   "used_max": 35000,
-   "used_min": 24000,
+   "unused_price": 41000,
+   "used_max": 39000,
+   "used_min": 27000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -21287,9 +21287,9 @@
   },
   {
    "name": "SIMフリー AQUOS wish5 SH-M32 楽天版",
-   "unused_price": 25000,
-   "used_max": 23000,
-   "used_min": 16000,
+   "unused_price": 29000,
+   "used_max": 26000,
+   "used_min": 18000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -21319,9 +21319,9 @@
   },
   {
    "name": "SIMフリー AQUOS R5G SH-RM14 楽天版",
-   "unused_price": 11000,
-   "used_max": 9000,
-   "used_min": 6000,
+   "unused_price": 15000,
+   "used_max": 13000,
+   "used_min": 9000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
