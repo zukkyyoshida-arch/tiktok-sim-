@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T02:30:42+09:00",
+ "fetched_at": "2026-12-04T02:30:41+09:00",
  "source": "https://k-tai-iosys.com/pricelist/smartphone/<brand>/",
  "note": "本番(Streamlit Cloud)からは買取サイトが403で取得できないため、住宅IP環境で取得したこのスナップショットをフォールバックに使う。",
  "brands": [
@@ -9303,57 +9303,57 @@
   },
   {
    "name": "docomo版SIMフリー Galaxy A25 5G SC-53F docomo版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "au版SIMフリー Galaxy A25 5G SCG33 au版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "SoftBank版SIMフリー Galaxy A25 5G SM-A253Z SoftBank版",
-   "unused_price": 15200,
-   "used_max": 13600,
-   "used_min": 8800,
+   "unused_price": 13600,
+   "used_max": 11600,
+   "used_min": 8000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "UQmobile版SIMフリー Galaxy A25 5G SCG33 UQmobile版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "Ymobile版SIMフリー Galaxy A25 5G SM-A253Z Ymobile版",
-   "unused_price": 15200,
-   "used_max": 13600,
-   "used_min": 8800,
+   "unused_price": 13600,
+   "used_max": 11600,
+   "used_min": 8000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "国内版SIMフリー Galaxy A25 国内版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
   {
    "name": "楽天版SIMフリー Galaxy A25 5G 楽天版",
-   "unused_price": 19000,
-   "used_max": 17000,
-   "used_min": 11000,
+   "unused_price": 17000,
+   "used_max": 15000,
+   "used_min": 10000,
    "brand": "galaxy",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/galaxy/"
   },
