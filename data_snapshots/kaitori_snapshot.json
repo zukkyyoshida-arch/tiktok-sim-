@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T02:30:41+09:00",
+ "fetched_at": "2026-12-05T02:30:42+09:00",
  "source": "https://k-tai-iosys.com/pricelist/smartphone/<brand>/",
  "note": "本番(Streamlit Cloud)からは買取サイトが403で取得できないため、住宅IP環境で取得したこのスナップショットをフォールバックに使う。",
  "brands": [
@@ -23,7 +23,7 @@
  "rows": [
   {
    "name": "docomo版SIMフリー iPhone Duo 256GB",
-   "unused_price": 330000,
+   "unused_price": 320000,
    "used_max": 302000,
    "used_min": 242000,
    "brand": "iphone",
@@ -31,7 +31,7 @@
   },
   {
    "name": "au版SIMフリー iPhone Duo 256GB",
-   "unused_price": 330000,
+   "unused_price": 320000,
    "used_max": 302000,
    "used_min": 242000,
    "brand": "iphone",
@@ -39,7 +39,7 @@
   },
   {
    "name": "SoftBank版SIMフリー iPhone Duo 256GB",
-   "unused_price": 264000,
+   "unused_price": 256000,
    "used_max": 241600,
    "used_min": 193600,
    "brand": "iphone",
@@ -47,7 +47,7 @@
   },
   {
    "name": "国内版SIMフリー iPhone Duo 256GB",
-   "unused_price": 330000,
+   "unused_price": 320000,
    "used_max": 302000,
    "used_min": 242000,
    "brand": "iphone",
@@ -55,7 +55,7 @@
   },
   {
    "name": "Rakuten版SIMフリー iPhone Duo 256GB",
-   "unused_price": 330000,
+   "unused_price": 320000,
    "used_max": 302000,
    "used_min": 242000,
    "brand": "iphone",
@@ -63,7 +63,7 @@
   },
   {
    "name": "docomo版SIMフリー iPhone Duo 512GB",
-   "unused_price": 360000,
+   "unused_price": 340000,
    "used_max": 322000,
    "used_min": 258000,
    "brand": "iphone",
@@ -71,7 +71,7 @@
   },
   {
    "name": "au版SIMフリー iPhone Duo 512GB",
-   "unused_price": 360000,
+   "unused_price": 340000,
    "used_max": 322000,
    "used_min": 258000,
    "brand": "iphone",
@@ -79,7 +79,7 @@
   },
   {
    "name": "SoftBank版SIMフリー iPhone Duo 512GB",
-   "unused_price": 288000,
+   "unused_price": 272000,
    "used_max": 257600,
    "used_min": 206400,
    "brand": "iphone",
@@ -87,7 +87,7 @@
   },
   {
    "name": "国内版SIMフリー iPhone Duo 512GB",
-   "unused_price": 360000,
+   "unused_price": 340000,
    "used_max": 322000,
    "used_min": 258000,
    "brand": "iphone",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Rakuten版SIMフリー iPhone Duo 512GB",
-   "unused_price": 360000,
+   "unused_price": 340000,
    "used_max": 322000,
    "used_min": 258000,
    "brand": "iphone",
@@ -103,7 +103,7 @@
   },
   {
    "name": "docomo版SIMフリー iPhone Duo 1TB",
-   "unused_price": 405000,
+   "unused_price": 395000,
    "used_max": 372000,
    "used_min": 298000,
    "brand": "iphone",
@@ -111,7 +111,7 @@
   },
   {
    "name": "au版SIMフリー iPhone Duo 1TB",
-   "unused_price": 405000,
+   "unused_price": 395000,
    "used_max": 372000,
    "used_min": 298000,
    "brand": "iphone",
@@ -119,7 +119,7 @@
   },
   {
    "name": "SoftBank版SIMフリー iPhone Duo 1TB",
-   "unused_price": 324000,
+   "unused_price": 316000,
    "used_max": 297600,
    "used_min": 238400,
    "brand": "iphone",
@@ -127,7 +127,7 @@
   },
   {
    "name": "国内版SIMフリー iPhone Duo 1TB",
-   "unused_price": 405000,
+   "unused_price": 395000,
    "used_max": 372000,
    "used_min": 298000,
    "brand": "iphone",
@@ -135,7 +135,7 @@
   },
   {
    "name": "Rakuten版SIMフリー iPhone Duo 1TB",
-   "unused_price": 405000,
+   "unused_price": 395000,
    "used_max": 372000,
    "used_min": 298000,
    "brand": "iphone",
@@ -143,361 +143,361 @@
   },
   {
    "name": "docomo版SIMフリー iPhone Duo 2TB",
-   "unused_price": 485000,
-   "used_max": 452000,
-   "used_min": 362000,
+   "unused_price": 475000,
+   "used_max": 445000,
+   "used_min": 356000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone Duo 2TB",
-   "unused_price": 485000,
-   "used_max": 452000,
-   "used_min": 362000,
+   "unused_price": 475000,
+   "used_max": 445000,
+   "used_min": 356000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone Duo 2TB",
-   "unused_price": 388000,
-   "used_max": 361600,
-   "used_min": 289600,
+   "unused_price": 380000,
+   "used_max": 356000,
+   "used_min": 284800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone Duo 2TB",
-   "unused_price": 485000,
-   "used_max": 452000,
-   "used_min": 362000,
+   "unused_price": 475000,
+   "used_max": 445000,
+   "used_min": 356000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone Duo 2TB",
-   "unused_price": 485000,
-   "used_max": 452000,
-   "used_min": 362000,
+   "unused_price": 475000,
+   "used_max": 445000,
+   "used_min": 356000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro Max 256GB",
-   "unused_price": 210000,
-   "used_max": 191000,
-   "used_min": 153000,
+   "unused_price": 200000,
+   "used_max": 190000,
+   "used_min": 152000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro Max 256GB",
-   "unused_price": 210000,
-   "used_max": 191000,
-   "used_min": 153000,
+   "unused_price": 200000,
+   "used_max": 190000,
+   "used_min": 152000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro Max 256GB",
-   "unused_price": 168000,
-   "used_max": 152800,
-   "used_min": 122400,
+   "unused_price": 160000,
+   "used_max": 152000,
+   "used_min": 121600,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro Max 256GB",
-   "unused_price": 210000,
-   "used_max": 191000,
-   "used_min": 153000,
+   "unused_price": 200000,
+   "used_max": 190000,
+   "used_min": 152000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro Max 256GB",
-   "unused_price": 210000,
-   "used_max": 191000,
-   "used_min": 153000,
+   "unused_price": 200000,
+   "used_max": 190000,
+   "used_min": 152000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro Max 512GB",
-   "unused_price": 240000,
-   "used_max": 221000,
-   "used_min": 177000,
+   "unused_price": 230000,
+   "used_max": 220000,
+   "used_min": 176000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro Max 512GB",
-   "unused_price": 240000,
-   "used_max": 221000,
-   "used_min": 177000,
+   "unused_price": 230000,
+   "used_max": 220000,
+   "used_min": 176000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro Max 512GB",
-   "unused_price": 192000,
-   "used_max": 176800,
-   "used_min": 141600,
+   "unused_price": 184000,
+   "used_max": 176000,
+   "used_min": 140800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro Max 512GB",
-   "unused_price": 240000,
-   "used_max": 221000,
-   "used_min": 177000,
+   "unused_price": 230000,
+   "used_max": 220000,
+   "used_min": 176000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro Max 512GB",
-   "unused_price": 240000,
-   "used_max": 221000,
-   "used_min": 177000,
+   "unused_price": 230000,
+   "used_max": 220000,
+   "used_min": 176000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro Max 1TB",
-   "unused_price": 271000,
-   "used_max": 256000,
-   "used_min": 205000,
+   "unused_price": 260000,
+   "used_max": 250000,
+   "used_min": 200000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro Max 1TB",
-   "unused_price": 271000,
-   "used_max": 256000,
-   "used_min": 205000,
+   "unused_price": 260000,
+   "used_max": 250000,
+   "used_min": 200000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro Max 1TB",
-   "unused_price": 216800,
-   "used_max": 204800,
-   "used_min": 164000,
+   "unused_price": 208000,
+   "used_max": 200000,
+   "used_min": 160000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro Max 1TB",
-   "unused_price": 271000,
-   "used_max": 256000,
-   "used_min": 205000,
+   "unused_price": 260000,
+   "used_max": 250000,
+   "used_min": 200000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro Max 1TB",
-   "unused_price": 271000,
-   "used_max": 256000,
-   "used_min": 205000,
+   "unused_price": 260000,
+   "used_max": 250000,
+   "used_min": 200000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro Max 2TB",
-   "unused_price": 351000,
-   "used_max": 321000,
-   "used_min": 257000,
+   "unused_price": 325000,
+   "used_max": 315000,
+   "used_min": 252000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro Max 2TB",
-   "unused_price": 351000,
-   "used_max": 321000,
-   "used_min": 257000,
+   "unused_price": 325000,
+   "used_max": 315000,
+   "used_min": 252000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro Max 2TB",
-   "unused_price": 280800,
-   "used_max": 256800,
-   "used_min": 205600,
+   "unused_price": 260000,
+   "used_max": 252000,
+   "used_min": 201600,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro Max 2TB",
-   "unused_price": 351000,
-   "used_max": 321000,
-   "used_min": 257000,
+   "unused_price": 325000,
+   "used_max": 315000,
+   "used_min": 252000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro Max 2TB",
-   "unused_price": 351000,
-   "used_max": 321000,
-   "used_min": 257000,
+   "unused_price": 325000,
+   "used_max": 315000,
+   "used_min": 252000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro 256GB",
-   "unused_price": 191000,
-   "used_max": 176000,
-   "used_min": 141000,
+   "unused_price": 185000,
+   "used_max": 175000,
+   "used_min": 140000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro 256GB",
-   "unused_price": 191000,
-   "used_max": 176000,
-   "used_min": 141000,
+   "unused_price": 185000,
+   "used_max": 175000,
+   "used_min": 140000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro 256GB",
-   "unused_price": 152800,
-   "used_max": 140800,
-   "used_min": 112800,
+   "unused_price": 148000,
+   "used_max": 140000,
+   "used_min": 112000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro 256GB",
-   "unused_price": 191000,
-   "used_max": 176000,
-   "used_min": 141000,
+   "unused_price": 185000,
+   "used_max": 175000,
+   "used_min": 140000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro 256GB",
-   "unused_price": 191000,
-   "used_max": 176000,
-   "used_min": 141000,
+   "unused_price": 185000,
+   "used_max": 175000,
+   "used_min": 140000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro 512GB",
-   "unused_price": 221000,
-   "used_max": 206000,
-   "used_min": 165000,
+   "unused_price": 205000,
+   "used_max": 195000,
+   "used_min": 156000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro 512GB",
-   "unused_price": 221000,
-   "used_max": 206000,
-   "used_min": 165000,
+   "unused_price": 205000,
+   "used_max": 195000,
+   "used_min": 156000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro 512GB",
-   "unused_price": 176800,
-   "used_max": 164800,
-   "used_min": 132000,
+   "unused_price": 164000,
+   "used_max": 156000,
+   "used_min": 124800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro 512GB",
-   "unused_price": 221000,
-   "used_max": 206000,
-   "used_min": 165000,
+   "unused_price": 205000,
+   "used_max": 195000,
+   "used_min": 156000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro 512GB",
-   "unused_price": 221000,
-   "used_max": 206000,
-   "used_min": 165000,
+   "unused_price": 205000,
+   "used_max": 195000,
+   "used_min": 156000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro 1TB",
-   "unused_price": 266000,
-   "used_max": 246000,
-   "used_min": 197000,
+   "unused_price": 240000,
+   "used_max": 230000,
+   "used_min": 184000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro 1TB",
-   "unused_price": 266000,
-   "used_max": 246000,
-   "used_min": 197000,
+   "unused_price": 240000,
+   "used_max": 230000,
+   "used_min": 184000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro 1TB",
-   "unused_price": 212800,
-   "used_max": 196800,
-   "used_min": 157600,
+   "unused_price": 192000,
+   "used_max": 184000,
+   "used_min": 147200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro 1TB",
-   "unused_price": 266000,
-   "used_max": 246000,
-   "used_min": 197000,
+   "unused_price": 240000,
+   "used_max": 230000,
+   "used_min": 184000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro 1TB",
-   "unused_price": 266000,
-   "used_max": 246000,
-   "used_min": 197000,
+   "unused_price": 240000,
+   "used_max": 230000,
+   "used_min": 184000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone18 Pro 2TB",
-   "unused_price": 331000,
-   "used_max": 311000,
-   "used_min": 249000,
+   "unused_price": 300000,
+   "used_max": 290000,
+   "used_min": 232000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone18 Pro 2TB",
-   "unused_price": 331000,
-   "used_max": 311000,
-   "used_min": 249000,
+   "unused_price": 300000,
+   "used_max": 290000,
+   "used_min": 232000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone18 Pro 2TB",
-   "unused_price": 264800,
-   "used_max": 248800,
-   "used_min": 199200,
+   "unused_price": 240000,
+   "used_max": 232000,
+   "used_min": 185600,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone18 Pro 2TB",
-   "unused_price": 331000,
-   "used_max": 311000,
-   "used_min": 249000,
+   "unused_price": 300000,
+   "used_max": 290000,
+   "used_min": 232000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone18 Pro 2TB",
-   "unused_price": 331000,
-   "used_max": 311000,
-   "used_min": 249000,
+   "unused_price": 300000,
+   "used_max": 290000,
+   "used_min": 232000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -632,704 +632,704 @@
   {
    "name": "docomo版SIMフリー iPhone17 256GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 93000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone17 256GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 93000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone17 256GB",
    "unused_price": 104800,
-   "used_max": 92800,
-   "used_min": 74400,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 256GB",
-   "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 93000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 256GB",
-   "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 93000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 256GB",
-   "unused_price": 92000,
-   "used_max": 81000,
-   "used_min": 65000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 512GB",
-   "unused_price": 151000,
-   "used_max": 139000,
-   "used_min": 111000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 512GB",
-   "unused_price": 151000,
-   "used_max": 139000,
-   "used_min": 111000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 512GB",
-   "unused_price": 120800,
-   "used_max": 111200,
-   "used_min": 88800,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 512GB",
-   "unused_price": 151000,
-   "used_max": 139000,
-   "used_min": 111000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 512GB",
-   "unused_price": 151000,
-   "used_max": 139000,
-   "used_min": 111000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 512GB",
-   "unused_price": 106000,
-   "used_max": 97000,
-   "used_min": 77000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 166000,
-   "used_max": 149000,
-   "used_min": 119000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 166000,
-   "used_max": 149000,
-   "used_min": 119000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 132800,
-   "used_max": 119200,
-   "used_min": 95200,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 166000,
-   "used_max": 149000,
-   "used_min": 119000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 166000,
-   "used_max": 149000,
-   "used_min": 119000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 116000,
-   "used_max": 104000,
-   "used_min": 83000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 190000,
-   "used_max": 175000,
-   "used_min": 140000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 190000,
-   "used_max": 175000,
-   "used_min": 140000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 152000,
-   "used_max": 140000,
-   "used_min": 112000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 190000,
-   "used_max": 175000,
-   "used_min": 140000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 190000,
-   "used_max": 175000,
-   "used_min": 140000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 133000,
-   "used_max": 122000,
-   "used_min": 98000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 220000,
-   "used_max": 194000,
-   "used_min": 155000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 220000,
-   "used_max": 194000,
-   "used_min": 155000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 176000,
-   "used_max": 155200,
-   "used_min": 124000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 220000,
-   "used_max": 194000,
-   "used_min": 155000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 220000,
-   "used_max": 194000,
-   "used_min": 155000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 154000,
-   "used_max": 135000,
-   "used_min": 108000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 180000,
-   "used_max": 166000,
-   "used_min": 133000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 180000,
-   "used_max": 166000,
-   "used_min": 133000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 144000,
-   "used_max": 132800,
-   "used_min": 106400,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 180000,
-   "used_max": 166000,
-   "used_min": 133000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 180000,
-   "used_max": 166000,
-   "used_min": 133000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 126000,
-   "used_max": 116000,
-   "used_min": 93000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 205000,
-   "used_max": 191000,
-   "used_min": 153000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 205000,
-   "used_max": 191000,
-   "used_min": 153000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 164000,
-   "used_max": 152800,
-   "used_min": 122400,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 205000,
-   "used_max": 191000,
-   "used_min": 153000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 205000,
-   "used_max": 191000,
-   "used_min": 153000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 144000,
-   "used_max": 133000,
-   "used_min": 107000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 221000,
-   "used_max": 211000,
-   "used_min": 169000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 221000,
-   "used_max": 211000,
-   "used_min": 169000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 176800,
-   "used_max": 168800,
-   "used_min": 135200,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 221000,
-   "used_max": 211000,
-   "used_min": 169000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 221000,
-   "used_max": 211000,
-   "used_min": 169000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 155000,
-   "used_max": 147000,
-   "used_min": 118000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 251000,
-   "used_max": 228000,
-   "used_min": 182000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 251000,
-   "used_max": 228000,
-   "used_min": 182000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 200800,
-   "used_max": 182400,
-   "used_min": 145600,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 251000,
-   "used_max": 228000,
-   "used_min": 182000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 251000,
-   "used_max": 228000,
-   "used_min": 182000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 176000,
-   "used_max": 159000,
-   "used_min": 127000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone Air 256GB",
-   "unused_price": 121000,
-   "used_max": 115000,
-   "used_min": 92000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone Air 256GB",
-   "unused_price": 121000,
-   "used_max": 115000,
-   "used_min": 92000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone Air 256GB",
-   "unused_price": 96800,
    "used_max": 92000,
    "used_min": 73600,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "Rakuten版SIMフリー iPhone Air 256GB",
-   "unused_price": 121000,
+   "name": "Rakuten版SIMフリー iPhone17 256GB",
+   "unused_price": 131000,
    "used_max": 115000,
    "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "国内版SIMフリー iPhone Air 256GB",
-   "unused_price": 121000,
+   "name": "国内版SIMフリー iPhone17 256GB",
+   "unused_price": 131000,
    "used_max": 115000,
    "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "海外版SIMフリー iPhone Air 256GB",
-   "unused_price": 85000,
+   "name": "海外版SIMフリー iPhone17 256GB",
+   "unused_price": 92000,
    "used_max": 80000,
    "used_min": 64000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "docomo版SIMフリー iPhone Air 512GB",
-   "unused_price": 133000,
-   "used_max": 125000,
-   "used_min": 100000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "au版SIMフリー iPhone Air 512GB",
-   "unused_price": 133000,
-   "used_max": 125000,
-   "used_min": 100000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "SoftBank版SIMフリー iPhone Air 512GB",
-   "unused_price": 106400,
-   "used_max": 100000,
-   "used_min": 80000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone Air 512GB",
-   "unused_price": 133000,
-   "used_max": 125000,
-   "used_min": 100000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "国内版SIMフリー iPhone Air 512GB",
-   "unused_price": 133000,
-   "used_max": 125000,
-   "used_min": 100000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "海外版SIMフリー iPhone Air 512GB",
-   "unused_price": 93000,
-   "used_max": 87000,
-   "used_min": 70000,
-   "brand": "iphone",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
-  },
-  {
-   "name": "docomo版SIMフリー iPhone Air 1TB",
-   "unused_price": 145000,
+   "name": "docomo版SIMフリー iPhone17 512GB",
+   "unused_price": 151000,
    "used_max": 135000,
    "used_min": 108000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "au版SIMフリー iPhone Air 1TB",
-   "unused_price": 145000,
+   "name": "au版SIMフリー iPhone17 512GB",
+   "unused_price": 151000,
    "used_max": 135000,
    "used_min": 108000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "SoftBank版SIMフリー iPhone Air 1TB",
-   "unused_price": 116000,
+   "name": "SoftBank版SIMフリー iPhone17 512GB",
+   "unused_price": 120800,
    "used_max": 108000,
    "used_min": 86400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "Rakuten版SIMフリー iPhone Air 1TB",
-   "unused_price": 145000,
+   "name": "Rakuten版SIMフリー iPhone17 512GB",
+   "unused_price": 151000,
    "used_max": 135000,
    "used_min": 108000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "国内版SIMフリー iPhone Air 1TB",
-   "unused_price": 145000,
+   "name": "国内版SIMフリー iPhone17 512GB",
+   "unused_price": 151000,
    "used_max": 135000,
    "used_min": 108000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "海外版SIMフリー iPhone Air 1TB",
-   "unused_price": 102000,
+   "name": "海外版SIMフリー iPhone17 512GB",
+   "unused_price": 106000,
    "used_max": 94000,
    "used_min": 75000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
-   "name": "docomo版SIMフリー iPhone16e 128GB",
+   "name": "docomo版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 166000,
+   "used_max": 140000,
+   "used_min": 112000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 166000,
+   "used_max": 140000,
+   "used_min": 112000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 132800,
+   "used_max": 112000,
+   "used_min": 89600,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 166000,
+   "used_max": 140000,
+   "used_min": 112000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 166000,
+   "used_max": 140000,
+   "used_min": 112000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 116000,
+   "used_max": 98000,
+   "used_min": 78000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 190000,
+   "used_max": 165000,
+   "used_min": 132000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 190000,
+   "used_max": 165000,
+   "used_min": 132000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 152000,
+   "used_max": 132000,
+   "used_min": 105600,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 190000,
+   "used_max": 165000,
+   "used_min": 132000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 190000,
+   "used_max": 165000,
+   "used_min": 132000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 133000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 210000,
+   "used_max": 185000,
+   "used_min": 148000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 210000,
+   "used_max": 185000,
+   "used_min": 148000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 168000,
+   "used_max": 148000,
+   "used_min": 118400,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 210000,
+   "used_max": 185000,
+   "used_min": 148000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 210000,
+   "used_max": 185000,
+   "used_min": 148000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 147000,
+   "used_max": 129000,
+   "used_min": 103000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 170000,
+   "used_max": 156000,
+   "used_min": 125000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 170000,
+   "used_max": 156000,
+   "used_min": 125000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 136000,
+   "used_max": 124800,
+   "used_min": 100000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 170000,
+   "used_max": 156000,
+   "used_min": 125000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 170000,
+   "used_max": 156000,
+   "used_min": 125000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 119000,
+   "used_max": 109000,
+   "used_min": 87000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 190000,
+   "used_max": 176000,
+   "used_min": 141000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 190000,
+   "used_max": 176000,
+   "used_min": 141000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 152000,
+   "used_max": 140800,
+   "used_min": 112800,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 190000,
+   "used_max": 176000,
+   "used_min": 141000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 190000,
+   "used_max": 176000,
+   "used_min": 141000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 133000,
+   "used_max": 123000,
+   "used_min": 98000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 210000,
+   "used_max": 196000,
+   "used_min": 157000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 210000,
+   "used_max": 196000,
+   "used_min": 157000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 168000,
+   "used_max": 156800,
+   "used_min": 125600,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 210000,
+   "used_max": 196000,
+   "used_min": 157000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 210000,
+   "used_max": 196000,
+   "used_min": 157000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 147000,
+   "used_max": 137000,
+   "used_min": 109000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 240000,
+   "used_max": 220000,
+   "used_min": 176000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 240000,
+   "used_max": 220000,
+   "used_min": 176000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 192000,
+   "used_max": 176000,
+   "used_min": 140800,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 240000,
+   "used_max": 220000,
+   "used_min": 176000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 240000,
+   "used_max": 220000,
+   "used_min": 176000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 168000,
+   "used_max": 154000,
+   "used_min": 123000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone Air 256GB",
+   "unused_price": 121000,
+   "used_max": 105000,
+   "used_min": 84000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone Air 256GB",
+   "unused_price": 121000,
+   "used_max": 105000,
+   "used_min": 84000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone Air 256GB",
+   "unused_price": 96800,
+   "used_max": 84000,
+   "used_min": 67200,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 256GB",
+   "unused_price": 121000,
+   "used_max": 105000,
+   "used_min": 84000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone Air 256GB",
+   "unused_price": 121000,
+   "used_max": 105000,
+   "used_min": 84000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone Air 256GB",
    "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "used_max": 73000,
+   "used_min": 58000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone Air 512GB",
+   "unused_price": 131000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone Air 512GB",
+   "unused_price": 131000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone Air 512GB",
+   "unused_price": 104800,
+   "used_max": 92000,
+   "used_min": 73600,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 512GB",
+   "unused_price": 131000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone Air 512GB",
+   "unused_price": 131000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone Air 512GB",
+   "unused_price": 92000,
+   "used_max": 80000,
+   "used_min": 64000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone Air 1TB",
+   "unused_price": 145000,
+   "used_max": 125000,
+   "used_min": 100000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "au版SIMフリー iPhone Air 1TB",
+   "unused_price": 145000,
+   "used_max": 125000,
+   "used_min": 100000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "SoftBank版SIMフリー iPhone Air 1TB",
+   "unused_price": 116000,
+   "used_max": 100000,
+   "used_min": 80000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 1TB",
+   "unused_price": 145000,
+   "used_max": 125000,
+   "used_min": 100000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "国内版SIMフリー iPhone Air 1TB",
+   "unused_price": 145000,
+   "used_max": 125000,
+   "used_min": 100000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "海外版SIMフリー iPhone Air 1TB",
+   "unused_price": 102000,
+   "used_max": 87000,
+   "used_min": 70000,
+   "brand": "iphone",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
+  },
+  {
+   "name": "docomo版SIMフリー iPhone16e 128GB",
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16e 128GB",
-   "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16e 128GB",
-   "unused_price": 68000,
-   "used_max": 63200,
-   "used_min": 50400,
+   "unused_price": 72000,
+   "used_max": 60800,
+   "used_min": 48800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16e 128GB",
-   "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16e 128GB",
-   "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16e 128GB",
-   "unused_price": 60000,
-   "used_max": 55000,
-   "used_min": 44000,
+   "unused_price": 63000,
+   "used_max": 53000,
+   "used_min": 42000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Ymobile版SIMフリー iPhone16e 128GB",
-   "unused_price": 68000,
-   "used_max": 63200,
-   "used_min": 50400,
+   "unused_price": 72000,
+   "used_max": 60800,
+   "used_min": 48800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "UQmobile版SIMフリー iPhone16e 128GB",
-   "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16e 256GB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16e 256GB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16e 256GB",
-   "unused_price": 72000,
-   "used_max": 67200,
-   "used_min": 53600,
+   "unused_price": 76000,
+   "used_max": 64800,
+   "used_min": 52000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16e 256GB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16e 256GB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16e 256GB",
-   "unused_price": 63000,
-   "used_max": 58000,
-   "used_min": 46000,
+   "unused_price": 67000,
+   "used_max": 56000,
+   "used_min": 45000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Ymobile版SIMフリー iPhone16e 256GB",
-   "unused_price": 72000,
-   "used_max": 67200,
-   "used_min": 53600,
+   "unused_price": 76000,
+   "used_max": 64800,
+   "used_min": 52000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "UQmobile版SIMフリー iPhone16e 256GB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -1399,120 +1399,120 @@
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 157000,
-   "used_max": 139000,
-   "used_min": 111000,
+   "unused_price": 156000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 157000,
-   "used_max": 139000,
-   "used_min": 111000,
+   "unused_price": 156000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 125600,
-   "used_max": 111200,
-   "used_min": 88800,
+   "unused_price": 124800,
+   "used_max": 104000,
+   "used_min": 83200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 157000,
-   "used_max": 139000,
-   "used_min": 111000,
+   "unused_price": 156000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 157000,
-   "used_max": 139000,
-   "used_min": 111000,
+   "unused_price": 156000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 110000,
-   "used_max": 97000,
-   "used_min": 77000,
+   "unused_price": 109000,
+   "used_max": 91000,
+   "used_min": 72000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro Max 256GB",
-   "unused_price": 110000,
-   "used_max": 97000,
-   "used_min": 77000,
+   "unused_price": 109000,
+   "used_max": 91000,
+   "used_min": 72000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 171000,
-   "used_max": 152000,
-   "used_min": 122000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 171000,
-   "used_max": 152000,
-   "used_min": 122000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 136800,
-   "used_max": 121600,
-   "used_min": 97600,
+   "used_max": 113600,
+   "used_min": 91200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 171000,
-   "used_max": 152000,
-   "used_min": 122000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 171000,
-   "used_max": 152000,
-   "used_min": 122000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 120000,
-   "used_max": 106000,
-   "used_min": 85000,
+   "used_max": 99000,
+   "used_min": 79000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro Max 512GB",
    "unused_price": 120000,
-   "used_max": 106000,
-   "used_min": 85000,
+   "used_max": 99000,
+   "used_min": 79000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 181000,
-   "used_max": 163000,
+   "used_max": 162000,
    "used_min": 130000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1520,7 +1520,7 @@
   {
    "name": "au版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 181000,
-   "used_max": 163000,
+   "used_max": 162000,
    "used_min": 130000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1528,7 +1528,7 @@
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 144800,
-   "used_max": 130400,
+   "used_max": 129600,
    "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1536,7 +1536,7 @@
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 181000,
-   "used_max": 163000,
+   "used_max": 162000,
    "used_min": 130000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1544,7 +1544,7 @@
   {
    "name": "国内版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 181000,
-   "used_max": 163000,
+   "used_max": 162000,
    "used_min": 130000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1552,7 +1552,7 @@
   {
    "name": "海外版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 127000,
-   "used_max": 114000,
+   "used_max": 113000,
    "used_min": 91000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1560,7 +1560,7 @@
   {
    "name": "香港版SIMフリー iPhone16 Pro Max 1TB",
    "unused_price": 127000,
-   "used_max": 114000,
+   "used_max": 113000,
    "used_min": 91000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -1568,224 +1568,224 @@
   {
    "name": "docomo版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 130000,
-   "used_max": 113000,
-   "used_min": 90000,
+   "used_max": 105000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 130000,
-   "used_max": 113000,
-   "used_min": 90000,
+   "used_max": 105000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 104000,
-   "used_max": 90400,
-   "used_min": 72000,
+   "used_max": 84000,
+   "used_min": 67200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 130000,
-   "used_max": 113000,
-   "used_min": 90000,
+   "used_max": 105000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 130000,
-   "used_max": 113000,
-   "used_min": 90000,
+   "used_max": 105000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 91000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "used_max": 73000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro 128GB",
    "unused_price": 91000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "used_max": 73000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 142000,
-   "used_max": 122000,
-   "used_min": 98000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 142000,
-   "used_max": 122000,
-   "used_min": 98000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 113600,
-   "used_max": 97600,
-   "used_min": 78400,
+   "used_max": 92000,
+   "used_min": 73600,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 142000,
-   "used_max": 122000,
-   "used_min": 98000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 142000,
-   "used_max": 122000,
-   "used_min": 98000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 99000,
-   "used_max": 85000,
-   "used_min": 68000,
+   "used_max": 80000,
+   "used_min": 64000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro 256GB",
    "unused_price": 99000,
-   "used_max": 85000,
-   "used_min": 68000,
+   "used_max": 80000,
+   "used_min": 64000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 152000,
-   "used_max": 137000,
-   "used_min": 110000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 152000,
-   "used_max": 137000,
-   "used_min": 110000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 121600,
-   "used_max": 109600,
-   "used_min": 88000,
+   "used_max": 104000,
+   "used_min": 83200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 152000,
-   "used_max": 137000,
-   "used_min": 110000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 152000,
-   "used_max": 137000,
-   "used_min": 110000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 106000,
-   "used_max": 95000,
-   "used_min": 77000,
+   "used_max": 91000,
+   "used_min": 72000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro 512GB",
    "unused_price": 106000,
-   "used_max": 95000,
-   "used_min": 77000,
+   "used_max": 91000,
+   "used_min": 72000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 162000,
-   "used_max": 147000,
-   "used_min": 118000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 162000,
-   "used_max": 147000,
-   "used_min": 118000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 129600,
-   "used_max": 117600,
-   "used_min": 94400,
+   "used_max": 113600,
+   "used_min": 91200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 162000,
-   "used_max": 147000,
-   "used_min": 118000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 162000,
-   "used_max": 147000,
-   "used_min": 118000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 113000,
-   "used_max": 102000,
-   "used_min": 82000,
+   "used_max": 99000,
+   "used_min": 79000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 Pro 1TB",
    "unused_price": 113000,
-   "used_max": 102000,
-   "used_min": 82000,
+   "used_max": 99000,
+   "used_min": 79000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -1960,175 +1960,175 @@
   {
    "name": "docomo版SIMフリー iPhone16 128GB",
    "unused_price": 101000,
-   "used_max": 94000,
-   "used_min": 71000,
+   "used_max": 90000,
+   "used_min": 68000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 128GB",
    "unused_price": 101000,
-   "used_max": 94000,
-   "used_min": 71000,
+   "used_max": 90000,
+   "used_min": 68000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 128GB",
    "unused_price": 80800,
-   "used_max": 75200,
-   "used_min": 56800,
+   "used_max": 72000,
+   "used_min": 54400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 128GB",
    "unused_price": 101000,
-   "used_max": 94000,
-   "used_min": 71000,
+   "used_max": 90000,
+   "used_min": 68000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 128GB",
    "unused_price": 101000,
-   "used_max": 94000,
-   "used_min": 71000,
+   "used_max": 90000,
+   "used_min": 68000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 128GB",
    "unused_price": 71000,
-   "used_max": 65000,
-   "used_min": 49000,
+   "used_max": 63000,
+   "used_min": 47000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 128GB",
    "unused_price": 71000,
-   "used_max": 65000,
-   "used_min": 49000,
+   "used_max": 63000,
+   "used_min": 47000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 256GB",
    "unused_price": 116000,
-   "used_max": 103000,
-   "used_min": 77000,
+   "used_max": 100000,
+   "used_min": 75000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 256GB",
    "unused_price": 116000,
-   "used_max": 103000,
-   "used_min": 77000,
+   "used_max": 100000,
+   "used_min": 75000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 256GB",
    "unused_price": 92800,
-   "used_max": 82400,
-   "used_min": 61600,
+   "used_max": 80000,
+   "used_min": 60000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 256GB",
    "unused_price": 116000,
-   "used_max": 103000,
-   "used_min": 77000,
+   "used_max": 100000,
+   "used_min": 75000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 256GB",
    "unused_price": 116000,
-   "used_max": 103000,
-   "used_min": 77000,
+   "used_max": 100000,
+   "used_min": 75000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 256GB",
    "unused_price": 81000,
-   "used_max": 72000,
-   "used_min": 53000,
+   "used_max": 70000,
+   "used_min": 52000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 256GB",
    "unused_price": 81000,
-   "used_max": 72000,
-   "used_min": 53000,
+   "used_max": 70000,
+   "used_min": 52000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone16 512GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "used_max": 110000,
+   "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone16 512GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "used_max": 110000,
+   "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone16 512GB",
    "unused_price": 104800,
-   "used_max": 92800,
-   "used_min": 69600,
+   "used_max": 88000,
+   "used_min": 66400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版SIMフリー iPhone16 512GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "used_max": 110000,
+   "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone16 512GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "used_max": 110000,
+   "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone16 512GB",
    "unused_price": 92000,
-   "used_max": 81000,
-   "used_min": 60000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone16 512GB",
    "unused_price": 92000,
-   "used_max": 81000,
-   "used_min": 60000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone15 Pro Max 256GB",
    "unused_price": 122000,
-   "used_max": 111000,
+   "used_max": 110000,
    "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2136,7 +2136,7 @@
   {
    "name": "au版SIMフリー iPhone15 Pro Max 256GB",
    "unused_price": 122000,
-   "used_max": 111000,
+   "used_max": 110000,
    "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2144,7 +2144,7 @@
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro Max 256GB",
    "unused_price": 97600,
-   "used_max": 88800,
+   "used_max": 88000,
    "used_min": 66400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2152,7 +2152,7 @@
   {
    "name": "Rakuten版 iPhone15 Pro Max 256GB",
    "unused_price": 122000,
-   "used_max": 111000,
+   "used_max": 110000,
    "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2160,7 +2160,7 @@
   {
    "name": "国内版SIMフリー iPhone15 Pro Max 256GB",
    "unused_price": 122000,
-   "used_max": 111000,
+   "used_max": 110000,
    "used_min": 83000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2184,40 +2184,40 @@
   {
    "name": "docomo版SIMフリー iPhone15 Pro Max 512GB",
    "unused_price": 131000,
-   "used_max": 121000,
-   "used_min": 91000,
+   "used_max": 120000,
+   "used_min": 90000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 Pro Max 512GB",
    "unused_price": 131000,
-   "used_max": 121000,
-   "used_min": 91000,
+   "used_max": 120000,
+   "used_min": 90000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro Max 512GB",
    "unused_price": 104800,
-   "used_max": 96800,
-   "used_min": 72800,
+   "used_max": 96000,
+   "used_min": 72000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 Pro Max 512GB",
    "unused_price": 131000,
-   "used_max": 121000,
-   "used_min": 91000,
+   "used_max": 120000,
+   "used_min": 90000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 Pro Max 512GB",
    "unused_price": 131000,
-   "used_max": 121000,
-   "used_min": 91000,
+   "used_max": 120000,
+   "used_min": 90000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -2240,7 +2240,7 @@
   {
    "name": "docomo版SIMフリー iPhone15 Pro Max 1TB",
    "unused_price": 141000,
-   "used_max": 131000,
+   "used_max": 130000,
    "used_min": 98000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2248,7 +2248,7 @@
   {
    "name": "au版SIMフリー iPhone15 Pro Max 1TB",
    "unused_price": 141000,
-   "used_max": 131000,
+   "used_max": 130000,
    "used_min": 98000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2256,7 +2256,7 @@
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro Max 1TB",
    "unused_price": 112800,
-   "used_max": 104800,
+   "used_max": 104000,
    "used_min": 78400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2264,7 +2264,7 @@
   {
    "name": "Rakuten版 iPhone15 Pro Max 1TB",
    "unused_price": 141000,
-   "used_max": 131000,
+   "used_max": 130000,
    "used_min": 98000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2272,7 +2272,7 @@
   {
    "name": "国内版SIMフリー iPhone15 Pro Max 1TB",
    "unused_price": 141000,
-   "used_max": 131000,
+   "used_max": 130000,
    "used_min": 98000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2296,216 +2296,216 @@
   {
    "name": "docomo版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 95000,
-   "used_max": 86000,
-   "used_min": 65000,
+   "used_max": 84000,
+   "used_min": 63000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 95000,
-   "used_max": 86000,
-   "used_min": 65000,
+   "used_max": 84000,
+   "used_min": 63000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 76000,
-   "used_max": 68800,
-   "used_min": 52000,
+   "used_max": 67200,
+   "used_min": 50400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 Pro 128GB",
    "unused_price": 95000,
-   "used_max": 86000,
-   "used_min": 65000,
+   "used_max": 84000,
+   "used_min": 63000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 95000,
-   "used_max": 86000,
-   "used_min": 65000,
+   "used_max": 84000,
+   "used_min": 63000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 67000,
-   "used_max": 60000,
-   "used_min": 45000,
+   "used_max": 58000,
+   "used_min": 44000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone15 Pro 128GB",
    "unused_price": 67000,
-   "used_max": 60000,
-   "used_min": 45000,
+   "used_max": 58000,
+   "used_min": 44000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "used_max": 94000,
+   "used_min": 71000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "used_max": 94000,
+   "used_min": 71000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 84000,
-   "used_max": 76800,
-   "used_min": 57600,
+   "used_max": 75200,
+   "used_min": 56800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 Pro 256GB",
    "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "used_max": 94000,
+   "used_min": 71000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "used_max": 94000,
+   "used_min": 71000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 74000,
-   "used_max": 67000,
-   "used_min": 50000,
+   "used_max": 65000,
+   "used_min": 49000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone15 Pro 256GB",
    "unused_price": 74000,
-   "used_max": 67000,
-   "used_min": 50000,
+   "used_max": 65000,
+   "used_min": 49000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone15 Pro 512GB",
    "unused_price": 115000,
-   "used_max": 106000,
-   "used_min": 80000,
+   "used_max": 104000,
+   "used_min": 78000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 Pro 512GB",
    "unused_price": 115000,
-   "used_max": 106000,
-   "used_min": 80000,
+   "used_max": 104000,
+   "used_min": 78000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro 512GB",
    "unused_price": 92000,
-   "used_max": 84800,
-   "used_min": 64000,
+   "used_max": 83200,
+   "used_min": 62400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 Pro 512GB",
    "unused_price": 115000,
-   "used_max": 106000,
-   "used_min": 80000,
+   "used_max": 104000,
+   "used_min": 78000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 Pro 512GB",
    "unused_price": 115000,
-   "used_max": 106000,
-   "used_min": 80000,
+   "used_max": 104000,
+   "used_min": 78000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 Pro 512GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 121000,
-   "used_max": 114000,
-   "used_min": 86000,
+   "used_max": 112000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 121000,
-   "used_max": 114000,
-   "used_min": 86000,
+   "used_max": 112000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 96800,
-   "used_max": 91200,
-   "used_min": 68800,
+   "used_max": 89600,
+   "used_min": 67200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 Pro 1TB",
    "unused_price": 121000,
-   "used_max": 114000,
-   "used_min": 86000,
+   "used_max": 112000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 121000,
-   "used_max": 114000,
-   "used_min": 86000,
+   "used_max": 112000,
+   "used_min": 84000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 60000,
+   "used_max": 78000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone15 Pro 1TB",
    "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 60000,
+   "used_max": 78000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -2679,48 +2679,48 @@
   },
   {
    "name": "docomo版SIMフリー iPhone15 128GB",
-   "unused_price": 76000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "unused_price": 75000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 128GB",
-   "unused_price": 76000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "unused_price": 75000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 128GB",
-   "unused_price": 60800,
-   "used_max": 54400,
-   "used_min": 40800,
+   "unused_price": 60000,
+   "used_max": 52800,
+   "used_min": 40000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 128GB",
-   "unused_price": 76000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "unused_price": 75000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 128GB",
-   "unused_price": 76000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "unused_price": 75000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 128GB",
    "unused_price": 53000,
-   "used_max": 47000,
+   "used_max": 46000,
    "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2728,7 +2728,7 @@
   {
    "name": "香港版SIMフリー iPhone15 128GB",
    "unused_price": 53000,
-   "used_max": 47000,
+   "used_max": 46000,
    "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2736,47 +2736,47 @@
   {
    "name": "docomo版SIMフリー iPhone15 256GB",
    "unused_price": 83000,
-   "used_max": 76000,
-   "used_min": 57000,
+   "used_max": 74000,
+   "used_min": 56000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone15 256GB",
    "unused_price": 83000,
-   "used_max": 76000,
-   "used_min": 57000,
+   "used_max": 74000,
+   "used_min": 56000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone15 256GB",
    "unused_price": 66400,
-   "used_max": 60800,
-   "used_min": 45600,
+   "used_max": 59200,
+   "used_min": 44800,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone15 256GB",
    "unused_price": 83000,
-   "used_max": 76000,
-   "used_min": 57000,
+   "used_max": 74000,
+   "used_min": 56000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone15 256GB",
    "unused_price": 83000,
-   "used_max": 76000,
-   "used_min": 57000,
+   "used_max": 74000,
+   "used_min": 56000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone15 256GB",
    "unused_price": 58000,
-   "used_max": 53000,
+   "used_max": 51000,
    "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -2784,7 +2784,7 @@
   {
    "name": "香港版SIMフリー iPhone15 256GB",
    "unused_price": 58000,
-   "used_max": 53000,
+   "used_max": 51000,
    "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3072,47 +3072,47 @@
   {
    "name": "docomo版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 75000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 75000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 60000,
-   "used_max": 54400,
-   "used_min": 40800,
+   "used_max": 52800,
+   "used_min": 40000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone14 Pro 128GB",
    "unused_price": 75000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 75000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 53000,
-   "used_max": 47000,
+   "used_max": 46000,
    "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3120,7 +3120,7 @@
   {
    "name": "香港版SIMフリー iPhone14 Pro 128GB",
    "unused_price": 53000,
-   "used_max": 47000,
+   "used_max": 46000,
    "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3128,112 +3128,112 @@
   {
    "name": "docomo版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 64800,
-   "used_max": 59200,
-   "used_min": 44800,
+   "used_max": 57600,
+   "used_min": 43200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone14 Pro 256GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 57000,
-   "used_max": 51000,
-   "used_min": 39000,
+   "used_max": 50000,
+   "used_min": 37000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone14 Pro 256GB",
    "unused_price": 57000,
-   "used_max": 51000,
-   "used_min": 39000,
+   "used_max": 50000,
+   "used_min": 37000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 86000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 86000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 68800,
-   "used_max": 63200,
-   "used_min": 47200,
+   "used_max": 61600,
+   "used_min": 46400,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone14 Pro 512GB",
    "unused_price": 86000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 86000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 60000,
-   "used_max": 55000,
-   "used_min": 41000,
+   "used_max": 53000,
+   "used_min": 40000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone14 Pro 512GB",
    "unused_price": 60000,
-   "used_max": 55000,
-   "used_min": 41000,
+   "used_max": 53000,
+   "used_min": 40000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -3464,112 +3464,112 @@
   {
    "name": "docomo版SIMフリー iPhone14 128GB",
    "unused_price": 54000,
-   "used_max": 48000,
-   "used_min": 36000,
+   "used_max": 46000,
+   "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone14 128GB",
    "unused_price": 54000,
-   "used_max": 48000,
-   "used_min": 36000,
+   "used_max": 46000,
+   "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone14 128GB",
    "unused_price": 43200,
-   "used_max": 38400,
-   "used_min": 28800,
+   "used_max": 36800,
+   "used_min": 28000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone14 128GB",
    "unused_price": 54000,
-   "used_max": 48000,
-   "used_min": 36000,
+   "used_max": 46000,
+   "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone14 128GB",
    "unused_price": 54000,
-   "used_max": 48000,
-   "used_min": 36000,
+   "used_max": 46000,
+   "used_min": 35000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone14 128GB",
    "unused_price": 38000,
-   "used_max": 33000,
-   "used_min": 25000,
+   "used_max": 32000,
+   "used_min": 24000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone14 128GB",
    "unused_price": 38000,
-   "used_max": 33000,
-   "used_min": 25000,
+   "used_max": 32000,
+   "used_min": 24000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "docomo版SIMフリー iPhone14 256GB",
    "unused_price": 62000,
-   "used_max": 54000,
-   "used_min": 41000,
+   "used_max": 52000,
+   "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "au版SIMフリー iPhone14 256GB",
    "unused_price": 62000,
-   "used_max": 54000,
-   "used_min": 41000,
+   "used_max": 52000,
+   "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "SoftBank版SIMフリー iPhone14 256GB",
    "unused_price": 49600,
-   "used_max": 43200,
-   "used_min": 32800,
+   "used_max": 41600,
+   "used_min": 31200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "Rakuten版 iPhone14 256GB",
    "unused_price": 62000,
-   "used_max": 54000,
-   "used_min": 41000,
+   "used_max": 52000,
+   "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "国内版SIMフリー iPhone14 256GB",
    "unused_price": 62000,
-   "used_max": 54000,
-   "used_min": 41000,
+   "used_max": 52000,
+   "used_min": 39000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "海外版SIMフリー iPhone14 256GB",
    "unused_price": 43000,
-   "used_max": 37000,
-   "used_min": 28000,
+   "used_max": 36000,
+   "used_min": 27000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
   {
    "name": "香港版SIMフリー iPhone14 256GB",
    "unused_price": 43000,
-   "used_max": 37000,
-   "used_min": 28000,
+   "used_max": 36000,
+   "used_min": 27000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
   },
@@ -3632,7 +3632,7 @@
   {
    "name": "docomo版SIMフリー iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3640,7 +3640,7 @@
   {
    "name": "au版SIMフリー iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3648,7 +3648,7 @@
   {
    "name": "SoftBank版SIMフリー iPhoneSE 第3世代 64GB",
    "unused_price": 33600,
-   "used_max": 17600,
+   "used_max": 16000,
    "used_min": 11200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3656,7 +3656,7 @@
   {
    "name": "国内版SIMフリー iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3664,7 +3664,7 @@
   {
    "name": "Rakuten版 iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3672,7 +3672,7 @@
   {
    "name": "UQmobile版 iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -3680,7 +3680,7 @@
   {
    "name": "Ymobile版 iPhoneSE 第3世代 64GB",
    "unused_price": 33600,
-   "used_max": 17600,
+   "used_max": 16000,
    "used_min": 11200,
    "brand": "iphone",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/iphone/"
@@ -20160,112 +20160,112 @@
   {
    "name": "Rakuten版SIMフリー iPhone17 256GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 93000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 512GB",
-   "unused_price": 151000,
-   "used_max": 139000,
-   "used_min": 111000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 256GB",
-   "unused_price": 166000,
-   "used_max": 149000,
-   "used_min": 119000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 512GB",
-   "unused_price": 190000,
-   "used_max": 175000,
-   "used_min": 140000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro 1TB",
-   "unused_price": 220000,
-   "used_max": 194000,
-   "used_min": 155000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 256GB",
-   "unused_price": 180000,
-   "used_max": 166000,
-   "used_min": 133000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 512GB",
-   "unused_price": 205000,
-   "used_max": 191000,
-   "used_min": 153000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 1TB",
-   "unused_price": 221000,
-   "used_max": 211000,
-   "used_min": 169000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 2TB",
-   "unused_price": 251000,
-   "used_max": 228000,
-   "used_min": 182000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone Air 256GB",
-   "unused_price": 121000,
    "used_max": 115000,
    "used_min": 92000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
-   "name": "Rakuten版SIMフリー iPhone Air 512GB",
-   "unused_price": 133000,
-   "used_max": 125000,
-   "used_min": 100000,
-   "brand": "rakuten",
-   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
-  },
-  {
-   "name": "Rakuten版SIMフリー iPhone Air 1TB",
-   "unused_price": 145000,
+   "name": "Rakuten版SIMフリー iPhone17 512GB",
+   "unused_price": 151000,
    "used_max": 135000,
    "used_min": 108000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 256GB",
+   "unused_price": 166000,
+   "used_max": 140000,
+   "used_min": 112000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 512GB",
+   "unused_price": 190000,
+   "used_max": 165000,
+   "used_min": 132000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro 1TB",
+   "unused_price": 210000,
+   "used_max": 185000,
+   "used_min": 148000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 256GB",
+   "unused_price": 170000,
+   "used_max": 156000,
+   "used_min": 125000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 512GB",
+   "unused_price": 190000,
+   "used_max": 176000,
+   "used_min": 141000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 1TB",
+   "unused_price": 210000,
+   "used_max": 196000,
+   "used_min": 157000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone17 Pro MAX 2TB",
+   "unused_price": 240000,
+   "used_max": 220000,
+   "used_min": 176000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 256GB",
+   "unused_price": 121000,
+   "used_max": 105000,
+   "used_min": 84000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 512GB",
+   "unused_price": 131000,
+   "used_max": 115000,
+   "used_min": 92000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
+   "name": "Rakuten版SIMフリー iPhone Air 1TB",
+   "unused_price": 145000,
+   "used_max": 125000,
+   "used_min": 100000,
+   "brand": "rakuten",
+   "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
+  },
+  {
    "name": "Rakuten iPhone16e 128GGB",
-   "unused_price": 85000,
-   "used_max": 79000,
-   "used_min": 63000,
+   "unused_price": 90000,
+   "used_max": 76000,
+   "used_min": 61000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16e 256GGB",
-   "unused_price": 90000,
-   "used_max": 84000,
-   "used_min": 67000,
+   "unused_price": 95000,
+   "used_max": 81000,
+   "used_min": 65000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -20280,24 +20280,24 @@
   {
    "name": "Rakuten iPhone16 128GB",
    "unused_price": 101000,
-   "used_max": 94000,
-   "used_min": 71000,
+   "used_max": 90000,
+   "used_min": 68000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 256GB",
    "unused_price": 116000,
-   "used_max": 103000,
-   "used_min": 77000,
+   "used_max": 100000,
+   "used_min": 75000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 512GB",
    "unused_price": 131000,
-   "used_max": 116000,
-   "used_min": 87000,
+   "used_max": 110000,
+   "used_min": 83000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -20328,72 +20328,72 @@
   {
    "name": "Rakuten iPhone16 Pro 128GB",
    "unused_price": 130000,
-   "used_max": 113000,
-   "used_min": 90000,
+   "used_max": 105000,
+   "used_min": 84000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro 256GB",
    "unused_price": 142000,
-   "used_max": 122000,
-   "used_min": 98000,
+   "used_max": 115000,
+   "used_min": 92000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro 512GB",
    "unused_price": 152000,
-   "used_max": 137000,
-   "used_min": 110000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro 1TB",
    "unused_price": 162000,
-   "used_max": 147000,
-   "used_min": 118000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro Max 256GB",
-   "unused_price": 157000,
-   "used_max": 139000,
-   "used_min": 111000,
+   "unused_price": 156000,
+   "used_max": 130000,
+   "used_min": 104000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro Max 512GB",
    "unused_price": 171000,
-   "used_max": 152000,
-   "used_min": 122000,
+   "used_max": 142000,
+   "used_min": 114000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone16 Pro Max 1TB",
    "unused_price": 181000,
-   "used_max": 163000,
+   "used_max": 162000,
    "used_min": 130000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 128GB",
-   "unused_price": 76000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "unused_price": 75000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 256GB",
    "unused_price": 83000,
-   "used_max": 76000,
-   "used_min": 57000,
+   "used_max": 74000,
+   "used_min": 56000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -20432,39 +20432,39 @@
   {
    "name": "Rakuten iPhone15 Pro 128GB",
    "unused_price": 95000,
-   "used_max": 86000,
-   "used_min": 65000,
+   "used_max": 84000,
+   "used_min": 63000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 Pro 256GB",
    "unused_price": 105000,
-   "used_max": 96000,
-   "used_min": 72000,
+   "used_max": 94000,
+   "used_min": 71000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 Pro 512GB",
    "unused_price": 115000,
-   "used_max": 106000,
-   "used_min": 80000,
+   "used_max": 104000,
+   "used_min": 78000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 Pro 1TB",
    "unused_price": 121000,
-   "used_max": 114000,
-   "used_min": 86000,
+   "used_max": 112000,
+   "used_min": 84000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 Pro Max 256GB",
    "unused_price": 122000,
-   "used_max": 111000,
+   "used_max": 110000,
    "used_min": 83000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
@@ -20472,15 +20472,15 @@
   {
    "name": "Rakuten iPhone15 Pro Max 512GB",
    "unused_price": 131000,
-   "used_max": 121000,
-   "used_min": 91000,
+   "used_max": 120000,
+   "used_min": 90000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone15 Pro Max 1TB",
    "unused_price": 141000,
-   "used_max": 131000,
+   "used_max": 130000,
    "used_min": 98000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
@@ -20488,16 +20488,16 @@
   {
    "name": "Rakuten iPhone14 128GB",
    "unused_price": 54000,
-   "used_max": 48000,
-   "used_min": 36000,
+   "used_max": 46000,
+   "used_min": 35000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone14 256GB",
    "unused_price": 62000,
-   "used_max": 54000,
-   "used_min": 41000,
+   "used_max": 52000,
+   "used_min": 39000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -20536,24 +20536,24 @@
   {
    "name": "Rakuten iPhone14 Pro 128GB",
    "unused_price": 75000,
-   "used_max": 68000,
-   "used_min": 51000,
+   "used_max": 66000,
+   "used_min": 50000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone14 Pro 256GB",
    "unused_price": 81000,
-   "used_max": 74000,
-   "used_min": 56000,
+   "used_max": 72000,
+   "used_min": 54000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
   {
    "name": "Rakuten iPhone14 Pro 512GB",
    "unused_price": 86000,
-   "used_max": 79000,
-   "used_min": 59000,
+   "used_max": 77000,
+   "used_min": 58000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
   },
@@ -20808,7 +20808,7 @@
   {
    "name": "Rakuten iPhoneSE 第3世代 64GB",
    "unused_price": 42000,
-   "used_max": 22000,
+   "used_max": 20000,
    "used_min": 14000,
    "brand": "rakuten",
    "page_url": "https://k-tai-iosys.com/pricelist/smartphone/rakuten/"
