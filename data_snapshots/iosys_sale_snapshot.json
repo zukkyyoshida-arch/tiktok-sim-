@@ -1,9 +1,10 @@
 {
- "fetched_at": "2026-12-05T02:33:16+09:00",
+ "fetched_at": "2026-12-06T02:33:29+09:00",
  "source": "https://iosys.co.jp/items",
  "note": "中古相場タブの既定表示元。ライブ取得は「🔄 相場を再取得」ボタンを押したときのみ行う。更新は tools/update_iosys_snapshot.py。",
  "model_count": 112,
  "carried_over_models": [
+  "Xperia 10 IV SO-52C",
   "OPPO Reno7 A",
   "Galaxy A32 5G",
   "Xperia 10 IV SOG07",
@@ -11,11 +12,13 @@
   "OPPO A55s 5G",
   "OPPO reno 5 A",
   "AQUOS sense4",
+  "Xperia 5 III",
   "Galaxy A23 5G",
   "Galaxy A30",
   "OPPO A54 5G",
   "Xperia 10 IV A202SO",
   "Galaxy A51 5G",
+  "Galaxy A21",
   "OPPO reno3 A",
   "AQUOS zero6",
   "HUAWEI P30 lite",
@@ -33,9 +36,9 @@
   "Pixel 5",
   "Pixel 5a",
   "Redmi Note 10 JE",
+  "AQUOS sense3 basic",
   "AQUOS sense3 plus",
   "AQUOS sense7 plus",
-  "AQUOS wish4",
   "AQUOS zero2",
   "arrows 5G",
   "Galaxy A20",
@@ -46,7 +49,6 @@
   "Pixel 6a",
   "Redmi 9T",
   "Xperia 8",
-  "Xperia XZ2",
   "Xperia XZ3"
  ],
  "zero_hit_models": [
@@ -142,10 +144,10 @@
      "url": "https://iosys.co.jp/items/smartphone/arrows/docomo/arrows_we_f-51b/296368"
     },
     {
-     "name": "arrows We3 F-52G ライトブルー 【docomo版SIMフリー】",
-     "price": 24800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/arrows/docomo/arrows_we3_f-52g/413417"
+     "name": "arrows We F-51B ネイビー 【docomo版SIMフリー】",
+     "price": 10800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/arrows/docomo/arrows_we_f-51b/234995"
     },
     {
      "name": "arrows We3 F-52G ブラック 【docomo版SIMフリー】",
@@ -159,6 +161,12 @@
   "Xperia5 IV": {
    "items": [
     {
+     "name": "Xperia5 IV A204SO ブラック 【SoftBank版SIMフリー】",
+     "price": 22800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia5/softbank/xperia5_iv_a204so/286417"
+    },
+    {
      "name": "Xperia5 IV SO-54C グリーン 【docomo版SIMフリー】",
      "price": 25800,
      "rank": "中古Bランク",
@@ -169,18 +177,6 @@
      "price": 25800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iv_so-54c/387750"
-    },
-    {
-     "name": "Xperia5 IV A204SO ブラック 【SoftBank版SIMフリー】",
-     "price": 22800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/softbank/xperia5_iv_a204so/286417"
-    },
-    {
-     "name": "Xperia5 IV SO-54C エクリュホワイト 【docomo版SIMフリー】",
-     "price": 22800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iv_so-54c/268078"
     }
    ],
    "used_query": "Xperia5 IV"
@@ -217,16 +213,16 @@
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense7_sh-53c/348639"
     },
     {
-     "name": "AQUOS sense7 SH-53C ブルー 【docomo版SIMフリー】",
-     "price": 19800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense7_sh-53c/377059"
-    },
-    {
      "name": "AQUOS sense7 SH-53C ライトカッパー 【docomo版SIMフリー】",
      "price": 19800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense7_sh-53c/347151"
+    },
+    {
+     "name": "AQUOS sense7 SH-53C ブルー 【docomo版SIMフリー】",
+     "price": 19800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense7_sh-53c/377059"
     },
     {
      "name": "AQUOS sense7 SH-53C ブラック 【docomo版SIMフリー】",
@@ -252,6 +248,30 @@
   "AQUOS wish": {
    "items": [
     {
+     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
+     "price": 16800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301712"
+    },
+    {
+     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
+     "price": 13800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/334005"
+    },
+    {
+     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
+     "price": 13800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/336241"
+    },
+    {
+     "name": "AQUOS wish4 A402SH ホワイト 【Y!mobile版SIMフリー】",
+     "price": 24800,
+     "rank": "未使用品",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/ymobile/aquos_wish4_a402sh/339385"
+    },
+    {
      "name": "AQUOS wish3 SH-53D ブラック 【docomo版SIMフリー】",
      "price": 15800,
      "rank": "中古Bランク",
@@ -262,72 +282,6 @@
      "price": 15800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/338488"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/342583"
-    },
-    {
-     "name": "AQUOS wish2 SH-51C ブルー 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/252096"
-    },
-    {
-     "name": "AQUOS wish2 SH-51C ホワイト 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/260732"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/334005"
-    },
-    {
-     "name": "AQUOS wish5 SH-52F 64GB ユキ 【docomo版SIMフリー】",
-     "price": 32800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish5_sh-52f_ユキ/371076"
-    },
-    {
-     "name": "AQUOS wish5 SH-52F 64GB スミ 【docomo版SIMフリー】",
-     "price": 32800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish5_sh-52f_スミ/371077"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/298993"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301066"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301712"
-    },
-    {
-     "name": "AQUOS wish SHG06 オリーブグリーン 【au版SIMフリー】",
-     "price": 11800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/au/aquos_wish_shg06/237499"
-    },
-    {
-     "name": "AQUOS wish2 SH-51C ホワイト 【docomo版SIMフリー】",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/249865"
     },
     {
      "name": "AQUOS wish2 SH-51C コーラル 【docomo版SIMフリー】",
@@ -368,12 +322,6 @@
      "price": 22800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_r6_sh-51b/235788"
-    },
-    {
-     "name": "【SIMロック解除済】docomo AQUOS R6 SH-51B ブラック",
-     "price": 26800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_r6_sh-51b/223532"
     }
    ],
    "used_query": "AQUOS R6"
@@ -385,16 +333,16 @@
   "AQUOS sense5G": {
    "items": [
     {
-     "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A ライトカッパー",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/227255"
-    },
-    {
      "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A ニュアンスブラック",
      "price": 11800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/223449"
+    },
+    {
+     "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A ライトカッパー",
+     "price": 11800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/227255"
     },
     {
      "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A オリーブシルバー",
@@ -403,28 +351,10 @@
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g/234596"
     },
     {
-     "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A ライラック",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a_ライラック/227256"
-    },
-    {
-     "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A イエローゴールド",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/248412"
-    },
-    {
      "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A ライトカッパー",
      "price": 13800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/223219"
-    },
-    {
-     "name": "【SIMロック解除済】docomo AQUOS sense5G SH-53A コーラルレッド",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense5g_sh-53a/228991"
     },
     {
      "name": "【SIMロック解除済】au AQUOS sense5G SHG03 ブラック",
@@ -478,18 +408,6 @@
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/244450"
     },
     {
-     "name": "AQUOS sense6 SH-54B ライトカッパー 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/234990"
-    },
-    {
-     "name": "AQUOS sense6 SH-54B シルバー 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/243343"
-    },
-    {
      "name": "AQUOS sense6 SH-54B シルバー 【docomo版SIMフリー】",
      "price": 15800,
      "rank": "中古Bランク",
@@ -503,21 +421,9 @@
     },
     {
      "name": "AQUOS sense6 SH-54B ブラック 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/241584"
-    },
-    {
-     "name": "AQUOS sense6 SH-54B ブラック 【docomo版SIMフリー】",
      "price": 15800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/241585"
-    },
-    {
-     "name": "AQUOS sense6 SH-54B ブルーメタリック 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_sense6_sh-54b/282266"
     },
     {
      "name": "AQUOS sense6s SH-M19s-y ブラック 【ジャパネットたかた版SIMフリー】",
@@ -562,12 +468,6 @@
      "price": 22800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/reno9a/simfree/reno9a_cph2523/291822"
-    },
-    {
-     "name": "OPPO Reno9A CPH2523 ムーンホワイト 【mineo版SIMフリー】",
-     "price": 19800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/reno9a/simfree/reno9a_cph2523/444612"
     },
     {
      "name": "OPPO Reno9A A301OP ナイトブラック 【Y!mobile版SIMフリー】",
@@ -672,24 +572,6 @@
   },
   "AQUOS wish2": {
    "items": [
-    {
-     "name": "AQUOS wish2 SH-51C ブルー 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/252096"
-    },
-    {
-     "name": "AQUOS wish2 SH-51C ホワイト 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/260732"
-    },
-    {
-     "name": "AQUOS wish2 SH-51C ホワイト 【docomo版SIMフリー】",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish2_sh-51c/249865"
-    },
     {
      "name": "AQUOS wish2 SH-51C コーラル 【docomo版SIMフリー】",
      "price": 13800,
@@ -796,7 +678,7 @@
   },
   "Xperia SOG08": {
    "items": [],
-   "used_query": "Xperia SOG08"
+   "used_query": "Xperia SOG 08"
   },
   "AQUOS sense6S": {
    "items": [
@@ -812,10 +694,10 @@
   "Galaxy A25 5G": {
    "items": [
     {
-     "name": "Galaxy A25 5G SC-53F ブラック 【docomo版SIMフリー】",
-     "price": 19800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/377794"
+     "name": "【箱傷み】Galaxy A25 5G SC-53F ブラック 【docomo版SIMフリー】",
+     "price": 24800,
+     "rank": "未使用品",
+     "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/365387"
     },
     {
      "name": "Galaxy A25 5G SC-53F ブルー 【docomo版SIMフリー】",
@@ -824,10 +706,16 @@
      "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/363092"
     },
     {
-     "name": "Galaxy A25 5G SCG33 ブラック 【UQmobile版SIMフリー】",
-     "price": 24800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/uqmobile/galaxy_a25_5g_scg33/357151"
+     "name": "Galaxy A25 5G SC-53F ライトブルー 【docomo版SIMフリー】",
+     "price": 19800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/371524"
+    },
+    {
+     "name": "Galaxy A25 5G SC-53F ブラック 【docomo版SIMフリー】",
+     "price": 19800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/377794"
     },
     {
      "name": "Galaxy A25 5G SM-A253Z ブルー 【Y!mobile版SIMフリー】",
@@ -840,12 +728,6 @@
      "price": 21800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/364585"
-    },
-    {
-     "name": "Galaxy A25 5G SM-A253Z ライトブルー 【Y!mobile版SIMフリー】",
-     "price": 21800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/ymobile/galaxy_a25_5g_sm-a253z/367482"
     },
     {
      "name": "Galaxy A25 5G SM-A253Z ブルー 【SoftBank版SIMフリー】",
@@ -872,6 +754,12 @@
      "url": "https://iosys.co.jp/items/smartphone/galaxy/uqmobile/galaxy_a25_5g_scg33/357149"
     },
     {
+     "name": "Galaxy A25 5G SCG33 ブラック 【UQmobile版SIMフリー】",
+     "price": 24800,
+     "rank": "未使用品",
+     "url": "https://iosys.co.jp/items/smartphone/galaxy/uqmobile/galaxy_a25_5g_scg33/357151"
+    },
+    {
      "name": "Galaxy A25 5G SCG33 ブルー 【UQmobile版SIMフリー】",
      "price": 24800,
      "rank": "未使用品",
@@ -884,30 +772,6 @@
      "url": "https://iosys.co.jp/items/smartphone/galaxy/softbank/galaxy_a25_5g_sm-a253z/381416"
     },
     {
-     "name": "Galaxy A25 5G SM-A253C ライトブルー 【Rakuten版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/rakuten/galaxy_a25_5g_sm-a253c/395790"
-    },
-    {
-     "name": "Galaxy A25 5G SM-A253Q ライトブルー 【国内版SIMフリー】",
-     "price": 26800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/simfree/galaxy_a25_5g_sm-a253q/357137"
-    },
-    {
-     "name": "Galaxy A25 5G SC-53F ライトブルー 【docomo版SIMフリー】",
-     "price": 19800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/docomo/galaxy_a25_5g_sc-53f/371524"
-    },
-    {
-     "name": "Galaxy A25 5G SM-A253C ブラック 【Rakuten版SIMフリー】",
-     "price": 24800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/rakuten/galaxy_a25_5g_sm-a253c/388850"
-    },
-    {
      "name": "Galaxy A25 5G SC-53F ライトブルー 【docomo版SIMフリー】",
      "price": 19800,
      "rank": "中古Bランク",
@@ -918,12 +782,6 @@
      "price": 21800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/galaxy/ymobile/galaxy_a25_5g_sm-a253z/363918"
-    },
-    {
-     "name": "Galaxy A25 5G SM-A253C ライトブルー 【Rakuten版SIMフリー】",
-     "price": 21800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/galaxy/rakuten/galaxy_a25_5g_sm-a253c/389928"
     },
     {
      "name": "Galaxy A25 5G SC-53F ブラック 【docomo版SIMフリー】",
@@ -985,6 +843,24 @@
   "AQUOS wish3": {
    "items": [
     {
+     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
+     "price": 16800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301712"
+    },
+    {
+     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
+     "price": 13800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/334005"
+    },
+    {
+     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
+     "price": 13800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/336241"
+    },
+    {
      "name": "AQUOS wish3 SH-53D ブラック 【docomo版SIMフリー】",
      "price": 15800,
      "rank": "中古Bランク",
@@ -995,36 +871,6 @@
      "price": 15800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/338488"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/342583"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 13800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/334005"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/298993"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D グリーン 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301066"
-    },
-    {
-     "name": "AQUOS wish3 SH-53D ホワイト 【docomo版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish3_sh-53d/301712"
     }
    ],
    "used_query": "AQUOS wish3"
@@ -1096,33 +942,9 @@
     },
     {
      "name": "Xperia Ace III SO-53C ブラック 【docomo版SIMフリー】",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/263085"
-    },
-    {
-     "name": "Xperia Ace III SO-53C グレー 【docomo版SIMフリー】",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/269650"
-    },
-    {
-     "name": "Xperia Ace III SO-53C ブラック 【docomo版SIMフリー】",
      "price": 18800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/244270"
-    },
-    {
-     "name": "Xperia Ace III SOG08 ブルー 【au版SIMフリー】",
-     "price": 18800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/au/xperia_ace_iii_sog08/245255"
-    },
-    {
-     "name": "【SIMロック解除済】docomo Xperia Ace II SO-41B ブラック",
-     "price": 11800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_ii_so-41b/222614"
     },
     {
      "name": "【SIMロック解除済】docomo Xperia Ace II SO-41B ブラック",
@@ -1166,16 +988,28 @@
   "Xperia1": {
    "items": [
     {
+     "name": "【SIMロック解除済】docomo Xperia1 II SO-51A パープル",
+     "price": 19800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_ii_so-51a/205383"
+    },
+    {
+     "name": "Xperia10 VII XQ-FE44 ホワイト 【国内版SIMフリー】",
+     "price": 59800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_vii_xq-fe44/411569"
+    },
+    {
      "name": "Xperia1 VI SOG13 プラチナシルバー 【au版SIMフリー】",
      "price": 84800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia1/au/xperia1_vi_sog13/444386"
     },
     {
-     "name": "Xperia10 VII SO-52F チャコールブラック 【docomo版SIMフリー】",
-     "price": 59800,
+     "name": "【SIMロック解除済】docomo Xperia1 II SO-51A パープル",
+     "price": 19800,
      "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_vii_so-52f/444389"
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_ii_so-51a/205264"
     },
     {
      "name": "Xperia10 VI SO-52E ブルー 【docomo版SIMフリー】",
@@ -1244,6 +1078,12 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_iii_so-51b/225032"
     },
     {
+     "name": "Xperia1 VII SO-51F オーキッドパープル 【docomo版SIMフリー】",
+     "price": 137800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vii_so-51f/405063"
+    },
+    {
      "name": "【SIMロック解除済】docomo Xperia1 III SO-51B フロストパープル",
      "price": 25800,
      "rank": "中古Cランク",
@@ -1254,18 +1094,6 @@
      "price": 33800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_iv_so-51c/268869"
-    },
-    {
-     "name": "Xperia1 VII SO-51F オーキッドパープル 【docomo版SIMフリー】",
-     "price": 137800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vii_so-51f/405063"
-    },
-    {
-     "name": "Xperia10 IV SO-52C ホワイト 【docomo版SIMフリー】",
-     "price": 18800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iv_so-52c/275702"
     },
     {
      "name": "Xperia10 V SO-52D ブラック 【docomo版SIMフリー】",
@@ -1292,6 +1120,18 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_so-52d/393859"
     },
     {
+     "name": "Xperia1 VI SO-51E プラチナシルバー 【docomo版SIMフリー】",
+     "price": 94800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vi_so-51e/351108"
+    },
+    {
+     "name": "Xperia10 V SO-52D ホワイト 【docomo版SIMフリー】",
+     "price": 24800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_so-52d/353719"
+    },
+    {
      "name": "【SIMロック解除済】docomo Xperia1 III SO-51B フロストグレー",
      "price": 25800,
      "rank": "中古Cランク",
@@ -1304,40 +1144,34 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/223261"
     },
     {
-     "name": "【SIMロック解除済】docomo Xperia10 III SO-52B ホワイト",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/230104"
-    },
-    {
      "name": "【SIMロック解除済】docomo Xperia1 III SO-51B フロストグレー",
      "price": 29800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_iii_so-51b/243930"
     },
     {
-     "name": "Xperia10 V SO-52D ホワイト 【docomo版SIMフリー】",
-     "price": 24800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_so-52d/353719"
-    },
-    {
-     "name": "Xperia1 VI SO-51E プラチナシルバー 【docomo版SIMフリー】",
-     "price": 94800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vi_so-51e/351108"
-    },
-    {
-     "name": "Xperia1 V SO-51D プラチナシルバー 【docomo版SIMフリー】",
-     "price": 67800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/278296"
-    },
-    {
      "name": "Xperia1 VII XQ-FS44 16GB/512GB スレートブラック 【国内版SIMフリー】",
      "price": 144800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia1/simfree/xperia1_vii_xq-fs44_16gb_512gb/380882"
+    },
+    {
+     "name": "Xperia10 VIII XQ-GH44 フロストグレー 【国内版SIMフリー】",
+     "price": 94800,
+     "rank": "未使用品",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_viii_xq-gh44/444428"
+    },
+    {
+     "name": "Xperia1 VII SOG15 モスグリーン 【au版SIMフリー】",
+     "price": 117800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/au/xperia1_vii_sog15/389608"
+    },
+    {
+     "name": "【ネットワーク利用制限▲】Xperia1 V SO-51D プラチナシルバー 【docomo版SIMフリー】",
+     "price": 57800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/275827"
     },
     {
      "name": "Xperia10 VI SO-52E ブラック 【docomo版SIMフリー】",
@@ -1352,16 +1186,28 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_vi_so-52e/345261"
     },
     {
-     "name": "【ネットワーク利用制限▲】Xperia1 V SO-51D プラチナシルバー 【docomo版SIMフリー】",
-     "price": 57800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/275827"
+     "name": "Xperia1 V SO-51D プラチナシルバー 【docomo版SIMフリー】",
+     "price": 67800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/278296"
     },
     {
      "name": "【ネットワーク利用制限▲】Xperia1 V SO-51D ブラック 【docomo版SIMフリー】",
      "price": 57800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/340533"
+    },
+    {
+     "name": "Xperia10 V Fun Edition SO-52D ミストグレー 【docomo版SIMフリー】",
+     "price": 20800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_fun_edition_so-52d/335699"
+    },
+    {
+     "name": "【SIMロック解除済】docomo Xperia1 SO-03L パープル",
+     "price": 11800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_so-03l/205000"
     },
     {
      "name": "Xperia10 V SO-52D ブラック 【docomo版SIMフリー】",
@@ -1376,52 +1222,10 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_fun_edition_so-52d/398106"
     },
     {
-     "name": "【SIMロック解除済】docomo Xperia10 III SO-52B ピンク",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/232071"
-    },
-    {
-     "name": "Xperia10 IV SO-52C ラベンダー 【docomo版SIMフリー】",
-     "price": 18800,
+     "name": "【SIMロック解除済】docomo Xperia10 III SO-52B ホワイト",
+     "price": 17800,
      "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iv_so-52c/368170"
-    },
-    {
-     "name": "【SIMロック解除済】docomo Xperia1 SO-03L パープル",
-     "price": 11800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_so-03l/205000"
-    },
-    {
-     "name": "【SIMロック解除済】docomo Xperia1 SO-03L パープル",
-     "price": 13800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_so-03l/193187"
-    },
-    {
-     "name": "Xperia1 V SO-51D ブラック 【docomo版SIMフリー】",
-     "price": 67800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_v_so-51d/281052"
-    },
-    {
-     "name": "Xperia10 VIII XQ-GH44 フロストグレー 【国内版SIMフリー】",
-     "price": 94800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_viii_xq-gh44/444428"
-    },
-    {
-     "name": "Xperia1 VI A401SO ブラック 【SoftBank版SIMフリー】",
-     "price": 84800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/softbank/xperia1_vi_a401so/404636"
-    },
-    {
-     "name": "Xperia1 VII SOG15 モスグリーン 【au版SIMフリー】",
-     "price": 117800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/au/xperia1_vii_sog15/389608"
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/230104"
     },
     {
      "name": "Xperia1 IV SO-51C パープル 【docomo版SIMフリー】",
@@ -1436,34 +1240,46 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/softbank/xperia10_v_a302so/355192"
     },
     {
+     "name": "Xperia1 VII SO-51F スレートブラック 【docomo版SIMフリー】",
+     "price": 117800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vii_so-51f/443989"
+    },
+    {
      "name": "Xperia10 VI SOG14 ブルー 【au版SIMフリー】",
      "price": 30800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia10/au/xperia10_vi_sog14/353201"
     },
     {
-     "name": "Xperia1 VII SOG15 オーキッドパープル 【au版SIMフリー】",
-     "price": 117800,
+     "name": "【SIMロック解除済】【ネットワーク利用制限－】docomo Xperia1 III SO-51B フロストパープル",
+     "price": 22800,
      "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/au/xperia1_vii_sog15/388416"
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_iii_so-51b/333110"
     },
     {
-     "name": "Xperia1 VII SO-51F スレートブラック 【docomo版SIMフリー】",
-     "price": 117800,
+     "name": "Xperia10 VI A402SO ホワイト 【SoftBank版SIMフリー】",
+     "price": 30800,
      "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia1/docomo/xperia1_vii_so-51f/443989"
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/softbank/xperia10_vi_a402so/406378"
+    },
+    {
+     "name": "Xperia1 VII XQ-FS44 256GB オーキッドパープル 【国内版SIMフリー】",
+     "price": 132800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/simfree/xperia1_vii_xq-fs44/389510"
+    },
+    {
+     "name": "Xperia1 VI A401SO ブラック 【SoftBank版SIMフリー】",
+     "price": 89800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia1/softbank/xperia1_vi_a401so/402801"
     }
    ],
    "used_query": "Xperia1"
   },
   "AQUOS sense3": {
    "items": [
-    {
-     "name": "【SIMロック解除済】au AQUOS sense3 basic SHV48 ブラック",
-     "price": 8980,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/au/aquos_sense3_basic_shv48/203044"
-    },
     {
      "name": "Y!mobile AQUOS sense3 SH-M12-y ライトカッパー",
      "price": 11800,
@@ -1599,27 +1415,9 @@
     },
     {
      "name": "Xperia Ace III SO-53C ブラック 【docomo版SIMフリー】",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/263085"
-    },
-    {
-     "name": "Xperia Ace III SO-53C グレー 【docomo版SIMフリー】",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/269650"
-    },
-    {
-     "name": "Xperia Ace III SO-53C ブラック 【docomo版SIMフリー】",
      "price": 18800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_ace_iii_so-53c/244270"
-    },
-    {
-     "name": "Xperia Ace III SOG08 ブルー 【au版SIMフリー】",
-     "price": 18800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/au/xperia_ace_iii_sog08/245255"
     }
    ],
    "used_query": "Xperia Ace III"
@@ -1631,10 +1429,10 @@
   "Xperia10 V": {
    "items": [
     {
-     "name": "Xperia10 VII SO-52F チャコールブラック 【docomo版SIMフリー】",
+     "name": "Xperia10 VII XQ-FE44 ホワイト 【国内版SIMフリー】",
      "price": 59800,
      "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_vii_so-52f/444389"
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_vii_xq-fe44/411569"
     },
     {
      "name": "Xperia10 VI SO-52E ブルー 【docomo版SIMフリー】",
@@ -1673,6 +1471,12 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_so-52d/353719"
     },
     {
+     "name": "Xperia10 VIII XQ-GH44 フロストグレー 【国内版SIMフリー】",
+     "price": 94800,
+     "rank": "未使用品",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_viii_xq-gh44/444428"
+    },
+    {
      "name": "Xperia10 VI SO-52E ブラック 【docomo版SIMフリー】",
      "price": 39800,
      "rank": "中古Aランク",
@@ -1685,6 +1489,12 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_vi_so-52e/345261"
     },
     {
+     "name": "Xperia10 V Fun Edition SO-52D ミストグレー 【docomo版SIMフリー】",
+     "price": 20800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_fun_edition_so-52d/335699"
+    },
+    {
      "name": "Xperia10 V SO-52D ブラック 【docomo版SIMフリー】",
      "price": 24800,
      "rank": "中古Bランク",
@@ -1695,12 +1505,6 @@
      "price": 24800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_v_fun_edition_so-52d/398106"
-    },
-    {
-     "name": "Xperia10 VIII XQ-GH44 フロストグレー 【国内版SIMフリー】",
-     "price": 94800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/simfree/xperia10_viii_xq-gh44/444428"
     },
     {
      "name": "Xperia10 V A302SO ラベンダー 【SoftBank版SIMフリー】",
@@ -1924,6 +1728,12 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia5/au/xperia5_ii_sog02/234200"
     },
     {
+     "name": "Xperia5 IV A204SO ブラック 【SoftBank版SIMフリー】",
+     "price": 22800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/xperia5/softbank/xperia5_iv_a204so/286417"
+    },
+    {
      "name": "Xperia5 IV SO-54C グリーン 【docomo版SIMフリー】",
      "price": 25800,
      "rank": "中古Bランク",
@@ -1936,40 +1746,10 @@
      "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iv_so-54c/387750"
     },
     {
-     "name": "Xperia5 III SO-53B フロストブラック 【docomo版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iii_so-53b/239781"
-    },
-    {
-     "name": "Xperia5 IV A204SO ブラック 【SoftBank版SIMフリー】",
-     "price": 22800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/softbank/xperia5_iv_a204so/286417"
-    },
-    {
      "name": "【SIMロック解除済】au Xperia5 II SOG02 ピンク",
      "price": 15800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia5/au/xperia5_ii_sog02/241369"
-    },
-    {
-     "name": "Xperia5 III SO-53B ピンク 【docomo版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iii_so-53b/263911"
-    },
-    {
-     "name": "Xperia5 III SO-53B ピンク 【docomo版SIMフリー】",
-     "price": 18800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iii_so-53b/271782"
-    },
-    {
-     "name": "Xperia5 IV SO-54C エクリュホワイト 【docomo版SIMフリー】",
-     "price": 22800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iv_so-54c/268078"
     },
     {
      "name": "Xperia5 V SO-53D ブルー 【docomo版SIMフリー】",
@@ -1982,12 +1762,6 @@
      "price": 39800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_v_so-53d/393064"
-    },
-    {
-     "name": "Xperia5 III SO-53B グリーン 【docomo版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia5/docomo/xperia5_iii_so-53b/256108"
     }
    ],
    "used_query": "Xperia5"
@@ -2040,58 +1814,10 @@
   "AQUOS wish4": {
    "items": [
     {
-     "name": "AQUOS wish4 SH-52E ブラック 【docomo版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish4_sh-52e/345112"
-    },
-    {
-     "name": "AQUOS wish4 A402SH ブラック 【Y!mobile版SIMフリー】",
-     "price": 22800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/ymobile/aquos_wish4_a402sh/377327"
-    },
-    {
      "name": "AQUOS wish4 A402SH ホワイト 【Y!mobile版SIMフリー】",
      "price": 24800,
      "rank": "未使用品",
      "url": "https://iosys.co.jp/items/smartphone/aquos/ymobile/aquos_wish4_a402sh/339385"
-    },
-    {
-     "name": "AQUOS wish4 A402SH ブラック 【Y!mobile版SIMフリー】",
-     "price": 24800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/ymobile/aquos_wish4_a402sh/339387"
-    },
-    {
-     "name": "AQUOS wish4 SH-52E ブラック 【docomo版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish4_sh-52e/337423"
-    },
-    {
-     "name": "AQUOS wish4 SH-52E ホワイト 【docomo版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish4_sh-52e/342799"
-    },
-    {
-     "name": "AQUOS wish4 法人モデル A403SH ブラック 【SoftBank版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/softbank/aquos_wish4_法人モデル_a403sh/362017"
-    },
-    {
-     "name": "AQUOS wish4 A402SH ブルー 【Y!mobile版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/ymobile/aquos_wish4_a402sh/389144"
-    },
-    {
-     "name": "AQUOS wish4 SH-52E ホワイト 【docomo版SIMフリー】",
-     "price": 20800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/aquos/docomo/aquos_wish4_sh-52e/355400"
     }
    ],
    "used_query": "AQUOS wish4"
@@ -2213,6 +1939,12 @@
   "iPhone 12": {
    "items": [
     {
+     "name": "iPhone12 A2402 (MGHV3J/A) 128GB ホワイト 【Rakuten版SIMフリー】",
+     "price": 39800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphone12_a2402/229419"
+    },
+    {
      "name": "【SIMロック解除済】au iPhone12 Pro Max A2410 (MGCU3J/A) 128GB グラファイト",
      "price": 69800,
      "rank": "中古Aランク",
@@ -2228,12 +1960,6 @@
      "price": 29800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone12/docomo/iphone12_mini_a2398/210689"
-    },
-    {
-     "name": "iPhone12 mini A2398 (MJQD3J/A) 128GB パープル 【国内版SIMフリー】",
-     "price": 32800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone12/simfree/iphone12_mini_a2398/216817"
     },
     {
      "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhone12 mini A2398 (MGDM3J/A) 128GB ホワイト",
@@ -2260,12 +1986,6 @@
      "url": "https://iosys.co.jp/items/smartphone/iphone12/au/iphone12_mini_a2398/317299"
     },
     {
-     "name": "【バッテリー80%未満】【SIMロック解除済】au iPhone12 mini A2398 (MGDP3J/A) 128GB ブルー",
-     "price": 19800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone12/au/iphone12_mini_a2398/317323"
-    },
-    {
      "name": "【バッテリー80%未満】【SIMロック解除済】SoftBank iPhone12 mini A2398 (MGDQ3J/A) 128GB グリーン",
      "price": 22800,
      "rank": "中古Bランク",
@@ -2290,10 +2010,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphone12/softbank/iphone12_mini_a2398/323871"
     },
     {
-     "name": "【バッテリー80%未満】iPhone12 mini A2398 (MGA63J/A) 64GB ホワイト 【Rakuten版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphone12_mini_a2398/330496"
+     "name": "【バッテリー80%未満】iPhone12 mini A2398 (MJQD3J/A) 128GB パープル 【国内版SIMフリー】",
+     "price": 22800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone12/simfree/iphone12_mini_a2398/328528"
+    },
+    {
+     "name": "【バッテリー80%未満】iPhone12 mini A2398 (MGA63J/A) 64GB ホワイト 【国内版SIMフリー】",
+     "price": 19800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone12/simfree/iphone12_mini_a2398/328518"
     }
    ],
    "used_query": "iPhone 12 mini"
@@ -2312,78 +2038,6 @@
   "iPhone SE2": {
    "items": [
     {
-     "name": "【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MXD02J/A) 128GB ブラック",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/226197"
-    },
-    {
-     "name": "【第2世代】 iPhoneSE A2296 (MHGQ3J/A) 64GB ホワイト 【Rakuten版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese2/237060"
-    },
-    {
-     "name": "【第2世代】 iPhoneSE A2296 (MHGR3J/A) 64GB (PRODUCT)RED 【Rakuten版SIMフリー】",
-     "price": 15800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese2/249390"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGR3J/A) 64GB (PRODUCT)RED",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/211585"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MXD22J/A) 128GB (PRODUCT)RED",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/221867"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGV3J/A) 128GB (PRODUCT)RED",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/226451"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/230995"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MX9U2J/A) 64GB (PRODUCT)RED",
-     "price": 12800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/214140"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGT3J/A) 128GB ブラック",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/228715"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGQ3J/A) 64GB ホワイト",
-     "price": 15800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/214502"
-    },
-    {
-     "name": "【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MX9U2J/A) 64GB (PRODUCT)RED",
-     "price": 12800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/205890"
-    },
-    {
-     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MXVV2J/A) 256GB (PRODUCT)RED",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307416"
-    },
-    {
      "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGV3J/A) 128GB (PRODUCT)RED",
      "price": 15800,
      "rank": "中古Bランク",
@@ -2394,30 +2048,6 @@
      "price": 15800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328182"
-    },
-    {
-     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MXD02J/A) 128GB ブラック",
-     "price": 12800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307424"
-    },
-    {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MX9U2J/A) 64GB (PRODUCT)RED 【国内版SIMフリー】",
-     "price": 12800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328180"
-    },
-    {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD22J/A) 128GB (PRODUCT)RED 【国内版SIMフリー】",
-     "price": 12800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328204"
-    },
-    {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXVU2J/A) 256GB ホワイト 【国内版SIMフリー】",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328208"
     },
     {
      "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGT3J/A) 128GB ブラック 【国内版SIMフリー】",
@@ -2432,6 +2062,18 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307390"
     },
     {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MXD02J/A) 128GB ブラック",
+     "price": 12800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307424"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD22J/A) 128GB (PRODUCT)RED 【国内版SIMフリー】",
+     "price": 12800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328204"
+    },
+    {
      "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MXD12J/A) 128GB ホワイト",
      "price": 12800,
      "rank": "中古Cランク",
@@ -2444,28 +2086,28 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307389"
     },
     {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト 【国内版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328165"
-    },
-    {
      "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGR3J/A) 64GB (PRODUCT)RED",
      "price": 12800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313958"
     },
     {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGT3J/A) 128GB ブラック 【国内版SIMフリー】",
-     "price": 12800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328199"
-    },
-    {
      "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD12J/A) 128GB ホワイト 【国内版SIMフリー】",
      "price": 12800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328202"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト 【国内版SIMフリー】",
+     "price": 16800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328165"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MX9R2J/A) 64GB ブラック 【国内版SIMフリー】",
+     "price": 12800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328176"
     },
     {
      "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD12J/A) 128GB ホワイト 【国内版SIMフリー】",
@@ -2480,16 +2122,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328168"
     },
     {
-     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MX9R2J/A) 64GB ブラック 【国内版SIMフリー】",
-     "price": 12800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328176"
-    },
-    {
      "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGQ3J/A) 64GB ホワイト 【Rakuten版SIMフリー】",
      "price": 12800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese2/330317"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGR3J/A) 64GB (PRODUCT)RED",
+     "price": 13800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313940"
     },
     {
      "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGQ3J/A) 64GB ホワイト",
@@ -2526,12 +2168,6 @@
      "price": 10800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313976"
-    },
-    {
-     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MX9T2J/A) 64GB ホワイト",
-     "price": 10800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313975"
     },
     {
      "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト 【国内版SIMフリー】",
@@ -2586,6 +2222,96 @@
      "price": 10800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307421"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313962"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 SoftBank iPhoneSE A2296 (MXD12J/A) 128GB ホワイト",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese2/320518"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MHGV3J/A) 128GB (PRODUCT)RED 【国内版SIMフリー】",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328185"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGP3J/A) 64GB ブラック",
+     "price": 12800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307399"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 SoftBank iPhoneSE A2296 (MHGT3J/A) 128GB ブラック",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese2/320515"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MXD02J/A) 128GB ブラック",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313961"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 SoftBank iPhoneSE A2296 (MXD22J/A) 128GB (PRODUCT)RED",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese2/320520"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGT3J/A) 128GB ブラック",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307405"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGP3J/A) 64GB ブラック",
+     "price": 10800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307417"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 SoftBank iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese2/320517"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 SoftBank iPhoneSE A2296 (MHGP3J/A) 64GB ブラック",
+     "price": 12800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese2/320509"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD12J/A) 128GB ホワイト 【国内版SIMフリー】",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328184"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 docomo iPhoneSE A2296 (MHGU3J/A) 128GB ホワイト",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/docomo/iphonese2/307407"
+    },
+    {
+     "name": "【バッテリー80%未満】【第2世代】 iPhoneSE A2296 (MXD22J/A) 128GB (PRODUCT)RED 【国内版SIMフリー】",
+     "price": 15800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphone_se2/328186"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】【第2世代】 au iPhoneSE A2296 (MHGP3J/A) 64GB ブラック",
+     "price": 10800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonese2/au/iphonese2/313972"
     }
    ],
    "used_query": "iPhone SE 第2世代"
@@ -2593,34 +2319,10 @@
   "iPhone SE3": {
    "items": [
     {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【docomo版SIMフリー】",
-     "price": 37800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/246771"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYE3J/A) 64GB (PRODUCT)RED 【au版SIMフリー】",
-     "price": 26800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/244738"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYD3J/A) 64GB スターライト 【Rakuten版SIMフリー】",
-     "price": 26800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese3/265866"
-    },
-    {
      "name": "【第3世代】 iPhoneSE A2782 (MMYD3J/A) 64GB スターライト 【docomo版SIMフリー】",
      "price": 21800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/242679"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYE3J/A) 64GB (PRODUCT)RED 【docomo版SIMフリー】",
-     "price": 32800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/239093"
     },
     {
      "name": "【第3世代】 iPhoneSE A2782 (MMYD3J/A) 64GB スターライト 【docomo版SIMフリー】",
@@ -2629,46 +2331,28 @@
      "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/240508"
     },
     {
+     "name": "【第3世代】 iPhoneSE A2782 (MMYC3J/A) 64GB ミッドナイト 【au版SIMフリー】",
+     "price": 32800,
+     "rank": "中古Aランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/240609"
+    },
+    {
+     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYG3J/A) 128GB スターライト 【docomo版SIMフリー】",
+     "price": 30800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/311059"
+    },
+    {
      "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【au版SIMフリー】",
      "price": 30800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/317615"
     },
     {
-     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYK3J/A) 256GB スターライト 【Rakuten版SIMフリー】",
-     "price": 45800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese3/330967"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYE3J/A) 64GB (PRODUCT)RED 【au版SIMフリー】",
-     "price": 21800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/245815"
-    },
-    {
-     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【国内版SIMフリー】",
-     "price": 25800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/simfree/iphonese3/329023"
-    },
-    {
      "name": "【第3世代】 iPhoneSE A2782 (MMYC3J/A) 64GB ミッドナイト 【au版SIMフリー】",
      "price": 32800,
      "rank": "中古Aランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/242054"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYE3J/A) 64GB (PRODUCT)RED 【Rakuten版SIMフリー】",
-     "price": 32800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/rakuten/iphonese3/251491"
-    },
-    {
-     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYC3J/A) 64GB ミッドナイト 【au版SIMフリー】",
-     "price": 26800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/317603"
     },
     {
      "name": "【第3世代】 iPhoneSE A2782 (MMYD3J/A) 64GB スターライト 【au版SIMフリー】",
@@ -2683,16 +2367,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/317625"
     },
     {
-     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【au版SIMフリー】",
-     "price": 25800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/317624"
-    },
-    {
      "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【docomo版SIMフリー】",
      "price": 30800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/docomo/iphonese3/311060"
+    },
+    {
+     "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【au版SIMフリー】",
+     "price": 25800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/317624"
     },
     {
      "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYF3J/A) 128GB ミッドナイト 【docomo版SIMフリー】",
@@ -2711,12 +2395,6 @@
      "price": 21800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese3/324167"
-    },
-    {
-     "name": "【第3世代】 iPhoneSE A2782 (MMYD3J/A) 64GB スターライト 【au版SIMフリー】",
-     "price": 32800,
-     "rank": "中古Aランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/240806"
     },
     {
      "name": "【バッテリー80%未満】【第3世代】 iPhoneSE A2782 (MMYC3J/A) 64GB ミッドナイト 【au版SIMフリー】",
@@ -2795,12 +2473,6 @@
      "price": 26800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphone/softbank/iphonese3/267170"
-    },
-    {
-     "name": "【箱傷み】【第3世代】 iPhoneSE A2782 (MMYC3J/A) 64GB ミッドナイト 【au版SIMフリー】",
-     "price": 57800,
-     "rank": "未使用品",
-     "url": "https://iosys.co.jp/items/smartphone/iphone/au/iphonese3/444114"
     }
    ],
    "used_query": "iPhone SE 第3世代"
@@ -2837,12 +2509,6 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/207620"
     },
     {
-     "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT112J/A) 256GB ブルー",
-     "price": 18800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/307218"
-    },
-    {
      "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT032J/A) 64GB ホワイト",
      "price": 16800,
      "rank": "中古Bランク",
@@ -2867,22 +2533,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/simfree/iphonexr_a2106/181986"
     },
     {
-     "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT0T2J/A) 128GB コーラル",
-     "price": 16800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/307211"
-    },
-    {
-     "name": "【SIMロック解除済】SoftBank iPhoneXR A2106 (MT032J/A) 64GB ホワイト",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/softbank/iphonexr_a2106/205869"
-    },
-    {
      "name": "iPhoneXR A2106 (MT0V2J/A) 256GB ブラック 【国内版SIMフリー】",
      "price": 22800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/simfree/iphonexr_a2106/205856"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT0T2J/A) 128GB コーラル",
+     "price": 16800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/307211"
     },
     {
      "name": "【バッテリー80%未満】iPhoneXR A2106 (MT032J/A) 64GB ホワイト 【国内版SIMフリー】",
@@ -2897,22 +2557,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/307187"
     },
     {
-     "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT0A2J/A) 64GB コーラル",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/194165"
-    },
-    {
-     "name": "iPhoneXR A2106 (MT0E2J/A) 64GB ブルー 【国内版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/simfree/iphonexr_a2106/191181"
-    },
-    {
      "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT062J/A) 64GB (PRODUCT)RED",
      "price": 17800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/168089"
+    },
+    {
+     "name": "【SIMロック解除済】SoftBank iPhoneXR A2106 (MT062J/A) 64GB (PRODUCT)RED",
+     "price": 17800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/softbank/iphonexr_a2106/208027"
     },
     {
      "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT0V2J/A) 256GB ブラック",
@@ -2927,28 +2581,22 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/313769"
     },
     {
-     "name": "【SIMロック解除済】SoftBank iPhoneXR A2106 (MT062J/A) 64GB (PRODUCT)RED",
-     "price": 17800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/softbank/iphonexr_a2106/208027"
-    },
-    {
      "name": "【SIMロック解除済】au iPhoneXR A2106 (MT082J/A) 64GB イエロー",
      "price": 17800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/186973"
     },
     {
-     "name": "【SIMロック解除済】au iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト",
-     "price": 20800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/174261"
-    },
-    {
      "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT0E2J/A) 64GB ブルー",
      "price": 17800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/198443"
+    },
+    {
+     "name": "【SIMロック解除済】au iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト",
+     "price": 20800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/174261"
     },
     {
      "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト",
@@ -2987,16 +2635,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/174595"
     },
     {
-     "name": "【バッテリー80%未満】iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト 【国内版SIMフリー】",
-     "price": 16800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexr/simfree/iphonexr_a2106/328146"
-    },
-    {
      "name": "【バッテリー80%未満】【SIMロック解除済】SoftBank iPhoneXR A2106 (MT0G2J/A) 128GB ブラック",
      "price": 19800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/softbank/iphonexr_a2106/320299"
+    },
+    {
+     "name": "【バッテリー80%未満】iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト 【国内版SIMフリー】",
+     "price": 16800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/simfree/iphonexr_a2106/328146"
     },
     {
      "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT0A2J/A) 64GB コーラル",
@@ -3075,6 +2723,30 @@
      "price": 23800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexr/au/iphonexr_a2106/174260"
+    },
+    {
+     "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXR A2106 (MT0J2J/A) 128GB ホワイト",
+     "price": 19800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/307190"
+    },
+    {
+     "name": "【SIMロック解除済】SoftBank iPhoneXR A2106 (MT0E2J/A) 64GB ブルー",
+     "price": 17800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/softbank/iphonexr_a2106/208026"
+    },
+    {
+     "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT0Q2J/A) 128GB イエロー",
+     "price": 20800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/179290"
+    },
+    {
+     "name": "【SIMロック解除済】docomo iPhoneXR A2106 (MT032J/A) 64GB ホワイト",
+     "price": 17800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexr/docomo/iphonexr_a2106/198896"
     }
    ],
    "used_query": "iPhone XR"
@@ -3088,22 +2760,10 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_a2098/203017"
     },
     {
-     "name": "【SIMロック解除済】docomo iPhoneXS A2098 (MTAX2J/A) 64GB シルバー",
-     "price": 20800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/docomo/iphonexs_a2098/190354"
-    },
-    {
      "name": "【SIMロック解除済】au iPhoneXS Max A2102 (MT6R2J/A) 64GB シルバー",
      "price": 27800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/215752"
-    },
-    {
-     "name": "【バッテリー80%未満】【SIMロック解除済】au iPhoneXS Max A2102 (MT6Q2J/A) 64GB スペースグレイ",
-     "price": 26800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/313486"
     },
     {
      "name": "【バッテリー80%未満】【SIMロック解除済】au iPhoneXS Max A2102 (MT6U2J/A) 256GB スペースグレイ",
@@ -3112,16 +2772,22 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/313489"
     },
     {
-     "name": "【バッテリー80%未満】iPhoneXS A2098 (MTE02J/A) 256GB スペースグレイ 【国内版SIMフリー】",
-     "price": 17800,
+     "name": "【バッテリー80%未満】【SIMロック解除済】au iPhoneXS Max A2102 (MT6Q2J/A) 64GB スペースグレイ",
+     "price": 26800,
      "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_a2098/328061"
+     "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/313486"
     },
     {
      "name": "【バッテリー80%未満】【SIMロック解除済】au iPhoneXS Max A2102 (MT6V2J/A) 256GB シルバー",
      "price": 29800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/313490"
+    },
+    {
+     "name": "【バッテリー80%未満】iPhoneXS A2098 (MTE02J/A) 256GB スペースグレイ 【国内版SIMフリー】",
+     "price": 17800,
+     "rank": "中古Bランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_a2098/328061"
     },
     {
      "name": "【SIMロック解除済】docomo iPhoneXS Max A2102 (MT6U2J/A) 256GB スペースグレイ",
@@ -3136,22 +2802,10 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_a2098/328058"
     },
     {
-     "name": "【バッテリー80%未満】【SIMロック解除済】au iPhoneXS A2098 (MTAW2J/A) 64GB スペースグレイ",
-     "price": 16800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_a2098/313324"
-    },
-    {
      "name": "【SIMロック解除済】docomo iPhoneXS Max A2102 (MT6X2J/A) 512GB スペースグレイ",
      "price": 34800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/docomo/iphonexs_max_a2102/180300"
-    },
-    {
-     "name": "【SIMロック解除済】au iPhoneXS Max A2102 (MT6X2J/A) 512GB スペースグレイ",
-     "price": 39800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/au/iphonexs_max_a2102/208758"
     },
     {
      "name": "iPhoneXS Max A2102 (MT6Q2J/A) 64GB スペースグレイ 【国内版SIMフリー】",
@@ -3166,16 +2820,16 @@
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/docomo/iphonexs_max_a2102/234810"
     },
     {
-     "name": "iPhoneXS Max A2102 (MT6Q2J/A) 64GB スペースグレイ 【国内版SIMフリー】",
-     "price": 27800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_max_a2102/178101"
-    },
-    {
      "name": "iPhoneXS Max A2102 (MT6R2J/A) 64GB シルバー 【国内版SIMフリー】",
      "price": 27800,
      "rank": "中古Cランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_max_a2102/180378"
+    },
+    {
+     "name": "iPhoneXS Max A2102 (MT6Q2J/A) 64GB スペースグレイ 【国内版SIMフリー】",
+     "price": 27800,
+     "rank": "中古Cランク",
+     "url": "https://iosys.co.jp/items/smartphone/iphonexs/simfree/iphonexs_max_a2102/178101"
     },
     {
      "name": "【SIMロック解除済】au iPhoneXS Max A2102 (MT6V2J/A) 256GB シルバー",
@@ -3206,12 +2860,6 @@
      "price": 29800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/iphonexs/docomo/iphonexs_max_a2102/306934"
-    },
-    {
-     "name": "【バッテリー80%未満】【SIMロック解除済】docomo iPhoneXS Max A2102 (MT6W2J/A) 256GB ゴールド",
-     "price": 25800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/iphonexs/docomo/iphonexs_max_a2102/306945"
     },
     {
      "name": "【SIMロック解除済】docomo iPhoneXS Max A2102 (MT6U2J/A) 256GB スペースグレイ",
@@ -3337,16 +2985,10 @@
   "Xperia XZ2": {
    "items": [
     {
-     "name": "【SIMロック解除済】SoftBank Xperia XZ2 702SO ディープグリーン",
-     "price": 6980,
+     "name": "【SIMロック解除済】docomo Xperia XZ2 Compact SO-05K ブラック",
+     "price": 5980,
      "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/softbank/xperia_xz2_702so/196326"
-    },
-    {
-     "name": "【SIMロック解除済】SoftBank Xperia XZ2 702SO リキッドシルバー",
-     "price": 6980,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia/softbank/xperia_xz2_702so/202067"
+     "url": "https://iosys.co.jp/items/smartphone/xperia/docomo/xperia_xz2_compact_so-05k/189274"
     }
    ],
    "used_query": "Xperia XZ2"
@@ -3416,18 +3058,6 @@
      "price": 17800,
      "rank": "中古Bランク",
      "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/230104"
-    },
-    {
-     "name": "【SIMロック解除済】docomo Xperia10 III SO-52B ピンク",
-     "price": 14800,
-     "rank": "中古Cランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/docomo/xperia10_iii_so-52b/232071"
-    },
-    {
-     "name": "Xperia10 III Lite XQ-BT44 ピンク 【Rakuten版SIMフリー】",
-     "price": 17800,
-     "rank": "中古Bランク",
-     "url": "https://iosys.co.jp/items/smartphone/xperia10/rakuten/xperia10_iii_lite_xq-bt44/251388"
     }
    ],
    "used_query": "Xperia10 III"
